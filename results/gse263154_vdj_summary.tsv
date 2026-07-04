@@ -1,0 +1,5 @@
+sample_accession	sample_id	tissue	tissue_full	donor_id	n_contigs	n_productive_tcr_contigs	n_productive_tcr_cells	n_unique_raw_clonotypes	top_clonotype_fraction
+GSM8186781	EAT1	EAT	Epicardial adipose tissue	donor_1	2769	2769	1422	1188	0.02461322081575246
+GSM8186784	RAA1	RAA	Right atrial appendage	donor_1	1181	1181	628	583	0.009554140127388535
+GSM8186787	EAT2	EAT	Epicardial adipose tissue	donor_2	19074	19074	9541	7632	0.013520595325437585
+GSM8186790	RAA2	RAA	Right atrial appendage	donor_2	11825	11825	6388	2996	0.09455228553537884

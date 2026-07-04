@@ -1,0 +1,7 @@
+pandas
+numpy
+openpyxl
+h5py
+matplotlib
+Pillow
+python-docx

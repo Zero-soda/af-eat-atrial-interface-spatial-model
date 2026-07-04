@@ -1,0 +1,9 @@
+analysis	score	tissue_short	AF_border_delta_mean	SR_border_delta_mean	AF_enhancement_over_SR	AF_direction_positive_n	AF_n	SR_direction_positive_n	SR_n
+full_model	arrhythmogenic_niche_score	AA	0.16604217320998704	0.12548729554192567	0.04055487766806137	2	2	2	2
+full_model	arrhythmogenic_niche_score	EAT	0.2731047188661307	0.1681966055251358	0.1049081133409949	2	2	2	2
+full_model	atrial_electrical_remodeling_score	AA	0.22959735489068436	-0.042154768856393965	0.27175212374707836	2	2	0	2
+full_model	atrial_electrical_remodeling_score	EAT	0.25939763594304766	0.017158966599797543	0.2422386693432501	2	2	1	2
+full_model	atrial_fibrotic_substrate_score	AA	0.36524315666813373	0.24814785320450833	0.1170953034636254	2	2	2	2
+full_model	atrial_fibrotic_substrate_score	EAT	0.4672100672372634	0.32093963461935576	0.14627043261790762	2	2	1	2
+full_model	immune_adipose_border_score	AA	-0.09671399192885707	0.17046880227766253	-0.2671827942065196	1	2	2	2
+full_model	immune_adipose_border_score	EAT	0.0927064534180812	0.16649121535625402	-0.07378476193817282	1	2	1	2

@@ -1,0 +1,6 @@
+score_name	score_label	n_paired_donors	mean_EAT_minus_RAA	median_EAT_minus_RAA	EAT_higher_n	RAA_higher_n
+adt_myeloid_macrophage_score	ADT myeloid/macrophage	2	1.4752583004508395	1.4752583004508395	2	0
+adt_trm_t_cell_score	ADT TRM/T-cell	2	0.41919036080757177	0.41919036080757177	2	0
+rna_immune_adipose_border_score	RNA immune-adipose border	2	-0.6143274980037847	-0.6143274980037847	1	1
+rna_macrophage_myeloid_score	RNA macrophage/myeloid	2	0.07141678130702617	0.07141678130702617	1	1
+rna_trm_t_cell_score	RNA TRM/T-cell	2	-1.0217330579849442	-1.0217330579849442	0	2

@@ -1,0 +1,2 @@
+control_type	n_requested_genes	n_present_genes	present_genes	AF_EAT_border_delta	SR_EAT_border_delta	AF_over_SR_EAT_enhancement
+housekeeping_gene_module	11	6	RPLP0;PPIA;RPL13A;RPS18;YWHAZ;SDHA	-0.5529598306377762	0.14670694067103923	-0.6996667713088154

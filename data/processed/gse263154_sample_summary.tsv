@@ -1,0 +1,5 @@
+sample_accession	sample_id	tissue	tissue_full	donor_id	n_cells	n_features	n_gene_expression_features	n_antibody_capture_features	mean_gex_umi_per_cell	median_gex_umi_per_cell	mean_adt_umi_per_cell	median_adt_umi_per_cell	rna_targets_detected	adt_targets_detected
+GSM8186779	EAT1	EAT	Epicardial adipose tissue	donor_1	4765	33549	33538	11	3610.328016789087	3116.0	1575.3611752360966	705.0	22	10
+GSM8186782	RAA1	RAA	Right atrial appendage	donor_1	1092	33549	33538	11	3115.203296703297	2745.5	2852.4386446886447	2754.5	22	10
+GSM8186785	EAT2	EAT	Epicardial adipose tissue	donor_2	19142	33549	33538	11	3852.971685299342	3496.0	938.4455124856337	800.0	22	10
+GSM8186788	RAA2	RAA	Right atrial appendage	donor_2	9278	33549	33538	11	3062.878637637422	2774.0	1636.793705539987	1198.0	22	10

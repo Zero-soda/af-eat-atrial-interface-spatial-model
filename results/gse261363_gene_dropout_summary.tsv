@@ -1,0 +1,9 @@
+score	tissue_short	n_gene_dropouts	AF_border_delta_sign_preserved_n	AF_border_delta_sign_preserved_fraction	AF_enhancement_sign_preserved_n	AF_enhancement_sign_preserved_fraction
+arrhythmogenic_niche_score	AA	39	39	1.0	39	1.0
+arrhythmogenic_niche_score	EAT	39	39	1.0	39	1.0
+atrial_electrical_remodeling_score	AA	14	14	1.0	14	1.0
+atrial_electrical_remodeling_score	EAT	14	14	1.0	14	1.0
+atrial_fibrotic_substrate_score	AA	15	15	1.0	15	1.0
+atrial_fibrotic_substrate_score	EAT	15	15	1.0	15	1.0
+immune_adipose_border_score	AA	10	10	1.0	10	1.0
+immune_adipose_border_score	EAT	10	10	1.0	10	1.0

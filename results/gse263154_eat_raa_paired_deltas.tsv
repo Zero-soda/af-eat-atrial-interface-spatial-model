@@ -1,0 +1,11 @@
+donor_id	score_name	score_label	EAT_score	RAA_score	EAT_minus_RAA
+donor_1	adt_myeloid_macrophage_score	ADT myeloid/macrophage	1.4628175542363941	-0.5847425900403749	2.047560144276769
+donor_1	adt_trm_t_cell_score	ADT TRM/T-cell	-0.1704239258909032	-0.3587803597510722	0.188356433860169
+donor_1	rna_immune_adipose_border_score	RNA immune-adipose border	0.08595243326863049	0.08298458671310667	0.0029678465555238176
+donor_1	rna_macrophage_myeloid_score	RNA macrophage/myeloid	1.0749630889557105	0.12791026996694466	0.9470528189887658
+donor_1	rna_trm_t_cell_score	RNA TRM/T-cell	-0.7239746437991053	-0.027730101510018458	-0.6962445422890868
+donor_2	adt_myeloid_macrophage_score	ADT myeloid/macrophage	0.012440746214445297	-0.8905157104104645	0.9029564566249098
+donor_2	adt_trm_t_cell_score	ADT TRM/T-cell	0.5896142866984743	-0.06041000105650026	0.6500242877549746
+donor_2	rna_immune_adipose_border_score	RNA immune-adipose border	-0.7002799312724153	0.531342911290678	-1.2316228425630933
+donor_2	rna_macrophage_myeloid_score	RNA macrophage/myeloid	-1.0035463076486844	-0.19932705127397082	-0.8042192563747135
+donor_2	rna_trm_t_cell_score	RNA TRM/T-cell	-0.297758414185839	1.0494631594949626	-1.3472215736808015

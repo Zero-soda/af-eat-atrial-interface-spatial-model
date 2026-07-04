@@ -1,0 +1,33 @@
+contrast	score	tissue_short	condition	n_patients	mean_delta	direction	area	n_AF	n_SR	cohens_d
+border_minus_distal	atrial_fibrotic_substrate_score	AA	AF	2.0	0.36524315666813373	all_positive				
+border_minus_distal	atrial_fibrotic_substrate_score	AA	SR	2.0	0.24814785320450833	all_positive				
+AF_minus_SR	atrial_fibrotic_substrate_score	AA			0.26370326068869543		border	2.0	2.0	1.2139910259654862
+AF_minus_SR	atrial_fibrotic_substrate_score	AA			0.14660795722507006		distal	2.0	2.0	1.900857792679808
+border_minus_distal	atrial_fibrotic_substrate_score	EAT	AF	2.0	0.4672100672372634	all_positive				
+border_minus_distal	atrial_fibrotic_substrate_score	EAT	SR	2.0	0.32093963461935576	mixed				
+AF_minus_SR	atrial_fibrotic_substrate_score	EAT			0.3920236905484953		border	2.0	2.0	0.693496062975363
+AF_minus_SR	atrial_fibrotic_substrate_score	EAT			0.24575325793058767		distal	2.0	2.0	0.824652097368565
+border_minus_distal	immune_adipose_border_score	AA	AF	2.0	-0.09671399192885707	mixed				
+border_minus_distal	immune_adipose_border_score	AA	SR	2.0	0.17046880227766253	all_positive				
+AF_minus_SR	immune_adipose_border_score	AA			-0.03936561499784558		border	2.0	2.0	-0.473251216120481
+AF_minus_SR	immune_adipose_border_score	AA			0.227817179208674		distal	2.0	2.0	1.7039165895573785
+border_minus_distal	immune_adipose_border_score	EAT	AF	2.0	0.0927064534180812	mixed				
+border_minus_distal	immune_adipose_border_score	EAT	SR	2.0	0.16649121535625402	mixed				
+AF_minus_SR	immune_adipose_border_score	EAT			0.13068534105528729		border	2.0	2.0	0.3443471374586297
+AF_minus_SR	immune_adipose_border_score	EAT			0.20447010299346013		distal	2.0	2.0	0.7589353187010911
+border_minus_distal	atrial_electrical_remodeling_score	AA	AF	2.0	0.22959735489068436	all_positive				
+border_minus_distal	atrial_electrical_remodeling_score	AA	SR	2.0	-0.042154768856393965	all_negative				
+AF_minus_SR	atrial_electrical_remodeling_score	AA			0.045237757156245784		border	2.0	2.0	0.2422195869339949
+AF_minus_SR	atrial_electrical_remodeling_score	AA			-0.22651436659083268		distal	2.0	2.0	-1.1465032138250069
+border_minus_distal	atrial_electrical_remodeling_score	EAT	AF	2.0	0.25939763594304766	all_positive				
+border_minus_distal	atrial_electrical_remodeling_score	EAT	SR	2.0	0.017158966599797543	mixed				
+AF_minus_SR	atrial_electrical_remodeling_score	EAT			0.09214246418207783		border	2.0	2.0	0.6328725576876857
+AF_minus_SR	atrial_electrical_remodeling_score	EAT			-0.15009620516117228		distal	2.0	2.0	-0.6323537800691764
+border_minus_distal	arrhythmogenic_niche_score	AA	AF	2.0	0.16604217320998704	all_positive				
+border_minus_distal	arrhythmogenic_niche_score	AA	SR	2.0	0.12548729554192567	all_positive				
+AF_minus_SR	arrhythmogenic_niche_score	AA			0.08985846761569855		border	2.0	2.0	0.7380597859780709
+AF_minus_SR	arrhythmogenic_niche_score	AA			0.04930358994763717		distal	2.0	2.0	1.3245840506502617
+border_minus_distal	arrhythmogenic_niche_score	EAT	AF	2.0	0.2731047188661307	all_positive				
+border_minus_distal	arrhythmogenic_niche_score	EAT	SR	2.0	0.1681966055251358	all_positive				
+AF_minus_SR	arrhythmogenic_niche_score	EAT			0.20495049859528675		border	2.0	2.0	0.5830458114259123
+AF_minus_SR	arrhythmogenic_niche_score	EAT			0.10004238525429185		distal	2.0	2.0	0.9605065943321622
