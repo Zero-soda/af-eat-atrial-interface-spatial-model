@@ -109,6 +109,13 @@ PALETTE = {
     "accent": (92, 87, 168),
 }
 
+DISPLAY_SCORE_LABELS = {
+    "atrial_fibrotic_substrate_score": "atrial fibrotic\nsubstrate",
+    "immune_adipose_border_score": "immune-adipose\nborder",
+    "atrial_electrical_remodeling_score": "atrial electrical\nremodelling",
+    "arrhythmogenic_niche_score": "composite interface\nsubstrate",
+}
+
 
 def font(size: int, bold: bool = False) -> ImageFont.FreeTypeFont:
     path = FONT_BOLD if bold else FONT_REGULAR
@@ -356,14 +363,14 @@ def draw_workflow_figure() -> None:
     body_font = font(25)
     small_font = font(21)
 
-    d.text((105, 70), "Interpretable spatial model for atrial fibrillation substrate", fill=PALETTE["ink"], font=title_font)
+    d.text((105, 70), "Public-data spatial modelling framework for AF substrate programs", fill=PALETTE["ink"], font=title_font)
     d.text((108, 135), "Public GeoMx DSP data: atrial appendage and epicardial adipose tissue border regions", fill=PALETTE["muted"], font=body_font)
 
     boxes = [
         (120, 250, 500, 540, "Public AF spatial data", "GSE261363\n4 patients: 2 AF, 2 SR\n48 tissue ROIs"),
         (615, 250, 995, 540, "Spatial ROI model", "Atrial appendage vs EAT\nBorder vs distal\nPatient-level summaries"),
-        (1110, 250, 1490, 540, "Three interpretable axes", "Fibrotic substrate\nImmune-adipose border\nElectrical remodeling"),
-        (1605, 250, 1985, 540, "AF niche output", "Composite arrhythmogenic\nniche score with\ntransparent gene modules"),
+        (1110, 250, 1490, 540, "Three interpretable axes", "Fibrotic substrate\nImmune-adipose border\nElectrical remodelling"),
+        (1605, 250, 1985, 540, "Interface output", "Composite interface\nsubstrate score with\ntransparent gene modules"),
     ]
     for x1, y1, x2, y2, h, body in boxes:
         draw_rounded_rect(d, (x1, y1, x2, y2), 16, PALETTE["panel"], (205, 213, 224), 2)
@@ -376,10 +383,10 @@ def draw_workflow_figure() -> None:
     draw_rounded_rect(d, (120, 665, 1985, 1085), 18, (255, 255, 255), (205, 213, 224), 2)
     d.text((160, 710), "Model outputs and manuscript logic", fill=PALETTE["ink"], font=h_font)
     outputs = [
-        ("atrial_fibrotic_substrate_score", "Collagen, matrix remodeling, myofibroblast activation"),
-        ("immune_adipose_border_score", "T-cell/macrophage inflammatory activity at EAT-AA interface"),
-        ("atrial_electrical_remodeling_score", "Atrial stress, calcium handling, conduction-related genes"),
-        ("arrhythmogenic_niche_score", "Mean of the three standardized axes; used as interpretable risk field"),
+        ("Atrial fibrotic substrate score", "Collagen, matrix remodelling, myofibroblast activation"),
+        ("Immune-adipose border score", "T-cell/macrophage inflammatory activity at EAT-AA interface"),
+        ("Atrial electrical remodelling score", "Atrial stress, calcium handling, conduction-related genes"),
+        ("Composite interface substrate score", "Mean of the three standardized axes; used as an interpretable spatial field"),
     ]
     y = 775
     for i, (name, desc) in enumerate(outputs):
@@ -388,7 +395,7 @@ def draw_workflow_figure() -> None:
         d.text((215, y), name, fill=PALETTE["ink"], font=body_font)
         d.text((720, y), desc, fill=PALETTE["muted"], font=body_font)
         y += 70
-    d.text((160, 1030), "Primary statistical unit: patient-level mean, not individual ROI as an independent patient.", fill=PALETTE["muted"], font=small_font)
+    d.text((160, 1030), "Primary quantitative unit: patient-level mean; individual ROIs are not treated as independent patients.", fill=PALETTE["muted"], font=small_font)
     img.save(FIGURES / "Figure_1_af_spatial_model_workflow.png", dpi=(300, 300))
 
 
@@ -396,7 +403,7 @@ def draw_roi_map(roi_scores: pd.DataFrame) -> None:
     score = "arrhythmogenic_niche_score"
     img = Image.new("RGB", (2200, 1320), PALETTE["bg"])
     d = ImageDraw.Draw(img)
-    d.text((95, 60), "GSE261363 spatial ROI maps: arrhythmogenic niche score", fill=PALETTE["ink"], font=font(50, True))
+    d.text((95, 60), "GSE261363 spatial ROI maps: interface substrate score", fill=PALETTE["ink"], font=font(50, True))
     d.text((98, 125), "Each point is one GeoMx ROI; shape encodes tissue side and outline encodes AF/SR.", fill=PALETTE["muted"], font=font(24))
 
     vals = roi_scores[score].astype(float)
@@ -470,7 +477,7 @@ def draw_heatmap(patient_summary: pd.DataFrame) -> None:
     x0, y0 = 560, 260
     cell_w, cell_h = 330, 82
     for j, score in enumerate(score_cols):
-        label = score.replace("_score", "").replace("_", "\n")
+        label = DISPLAY_SCORE_LABELS.get(score, score.replace("_score", "").replace("_", "\n"))
         d.multiline_text((x0 + j * cell_w + 20, y0 - 95), label, fill=PALETTE["ink"], font=font(20, True), spacing=3)
     for i, label in enumerate(labels):
         d.text((120, y0 + i * cell_h + 24), label, fill=PALETTE["ink"], font=font(24))
@@ -488,27 +495,57 @@ def draw_heatmap(patient_summary: pd.DataFrame) -> None:
     img.save(FIGURES / "Figure_3_af_score_heatmap.png", dpi=(300, 300))
 
 
-def draw_effects(contrasts: pd.DataFrame) -> None:
+def draw_effects(contrasts: pd.DataFrame, patient_summary: pd.DataFrame) -> None:
     target = contrasts[
         (contrasts["contrast"] == "border_minus_distal")
         & (contrasts["score"].isin(["atrial_fibrotic_substrate_score", "immune_adipose_border_score", "arrhythmogenic_niche_score"]))
     ].copy()
+    patient_points = []
+    for score in target["score"].unique():
+        for patient, sub in patient_summary.groupby("patient_id", observed=True):
+            for tissue in ["AA", "EAT"]:
+                tmp = sub[sub["tissue_short"] == tissue]
+                wide = tmp.pivot_table(index=["patient_id", "condition"], columns="area", values=score, aggfunc="mean")
+                if {"border", "distal"}.issubset(wide.columns):
+                    rec = wide.reset_index().iloc[0]
+                    patient_points.append(
+                        {
+                            "patient_id": patient,
+                            "condition": rec["condition"],
+                            "tissue_short": tissue,
+                            "score": score,
+                            "border_minus_distal": float(rec["border"] - rec["distal"]),
+                        }
+                    )
+    point_df = pd.DataFrame(patient_points)
     img = Image.new("RGB", (2200, 1200), PALETTE["bg"])
     d = ImageDraw.Draw(img)
     d.text((95, 70), "Border enrichment effects in AF and SR patients", fill=PALETTE["ink"], font=font(48, True))
-    d.text((98, 135), "Delta = border mean minus distal mean at patient level; N=2 patients per rhythm.", fill=PALETTE["muted"], font=font(23))
+    d.text((98, 135), "Delta = border mean minus distal mean; dots show individual patients and bars show patient-level means.", fill=PALETTE["muted"], font=font(23))
     x0, y0, w, h = 210, 260, 1780, 700
     y_positions = np.linspace(y0 + 90, y0 + h - 90, len(target))
-    minv, maxv = target["mean_delta"].min(), target["mean_delta"].max()
+    point_vals = point_df["border_minus_distal"] if not point_df.empty else pd.Series(dtype=float)
+    minv = min(target["mean_delta"].min(), point_vals.min() if not point_vals.empty else target["mean_delta"].min())
+    maxv = max(target["mean_delta"].max(), point_vals.max() if not point_vals.empty else target["mean_delta"].max())
     lim = max(abs(minv), abs(maxv), 0.1) * 1.15
 
-    for y, (_, row) in zip(y_positions, target.iterrows()):
+    for idx, (y, (_, row)) in enumerate(zip(y_positions, target.iterrows())):
         val = float(row["mean_delta"])
         x = x0 + w / 2 + (val / lim) * (w / 2)
         color = PALETTE["af"] if row["condition"] == "AF" else PALETTE["sr"]
-        d.line((x0 + w / 2, y, x, y), fill=color, width=12)
-        d.ellipse((x - 14, y - 14, x + 14, y + 14), fill=color)
-        label = f"{row['condition']} {row['tissue_short']} | {row['score'].replace('_score','').replace('_',' ')}"
+        d.line((x0 + w / 2, y, x, y), fill=color, width=10)
+        d.ellipse((x - 12, y - 12, x + 12, y + 12), fill=color)
+        sub_points = point_df[
+            (point_df["condition"] == row["condition"])
+            & (point_df["tissue_short"] == row["tissue_short"])
+            & (point_df["score"] == row["score"])
+        ].copy()
+        for point_idx, point in enumerate(sub_points.itertuples(index=False)):
+            px = x0 + w / 2 + (float(point.border_minus_distal) / lim) * (w / 2)
+            py = y + (-18 if point_idx % 2 == 0 else 18)
+            d.ellipse((px - 9, py - 9, px + 9, py + 9), fill=PALETTE["panel"], outline=color, width=3)
+            d.text((px + 12, py - 11), point.patient_id, fill=PALETTE["muted"], font=font(15))
+        label = f"{row['condition']} {row['tissue_short']} | {DISPLAY_SCORE_LABELS.get(row['score'], row['score']).replace(chr(10), ' ')}"
         d.text((x0, y - 36), label, fill=PALETTE["ink"], font=font(22))
         d.text((x + 22 if val >= 0 else x - 115, y - 15), f"{val:+.2f}", fill=PALETTE["ink"], font=font(22, True))
     d.line((x0 + w / 2, y0, x0 + w / 2, y0 + h), fill=(145, 154, 166), width=2)
@@ -529,7 +566,7 @@ def write_dataset_inventory(metadata: pd.DataFrame, inventory: pd.DataFrame) -> 
                 "AF_patients": metadata.query("condition == 'AF'")["patient_id"].nunique(),
                 "SR_patients": metadata.query("condition == 'SR'")["patient_id"].nunique(),
                 "ROIs": metadata.shape[0],
-                "primary_use": "Discovery of AF EAT-atrial border niche scores",
+                "primary_use": "Spatial modelling of AF EAT-atrial border substrate scores",
                 "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261363",
             },
             {
@@ -541,7 +578,7 @@ def write_dataset_inventory(metadata: pd.DataFrame, inventory: pd.DataFrame) -> 
                 "AF_patients": 18,
                 "SR_patients": 16,
                 "ROIs": "",
-                "primary_use": "Planned cell-type signature refinement and validation",
+                "primary_use": "Cell-state refinement layer",
                 "source_url": "https://singlecell.broadinstitute.org/single_cell/study/SCP2489/large-scale-single-nuclei-profiling-identifies-role-for-atrnl1-in-atrial-fibrillation",
             },
             {
@@ -553,7 +590,7 @@ def write_dataset_inventory(metadata: pd.DataFrame, inventory: pd.DataFrame) -> 
                 "AF_patients": 3,
                 "SR_patients": 4,
                 "ROIs": "",
-                "primary_use": "Planned orthogonal AF substrate validation",
+                "primary_use": "Single-nucleus cell-state refinement layer",
                 "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE238242",
             },
         ]
@@ -579,7 +616,7 @@ def write_brief_report(contrasts: pd.DataFrame, patient_summary: pd.DataFrame) -
         "- `atrial_fibrotic_substrate_score`",
         "- `immune_adipose_border_score`",
         "- `atrial_electrical_remodeling_score`",
-        "- `arrhythmogenic_niche_score`, the mean of the three standardized axes",
+        "- `interface_substrate_score`, the mean of the three standardized axes",
         "",
         "## Immediate Result Readout",
         "",
@@ -637,7 +674,7 @@ def main() -> None:
     draw_workflow_figure()
     draw_roi_map(roi_scores)
     draw_heatmap(patient_summary)
-    draw_effects(contrasts)
+    draw_effects(contrasts, patient_summary)
 
     print("Wrote:")
     for path in [

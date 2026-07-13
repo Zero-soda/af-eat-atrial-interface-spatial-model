@@ -1,5 +1,0 @@
-dataset	modality	organism	tissue	patients	AF_patients	SR_patients	ROIs	primary_use	source_url
-GSE261363	NanoString GeoMx DSP spatial transcriptomics	Homo sapiens	Right atrial appendage with surrounding epicardial adipose tissue	4	2.0	2.0	48	Discovery of AF EAT-atrial border niche scores	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261363
-GSE263154	CITE-seq plus TCR VDJ	Homo sapiens	Paired epicardial adipose tissue and right atrial appendage CD45+ immune cells	2				Orthogonal EAT-versus-RAA immune-axis assay validation, not AF-versus-SR validation	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE263154
-SCP2489 / Nat Commun 2024	Human left atrial snRNA-seq	Homo sapiens	Left atrium	34	18.0	16.0		Planned cell-type signature refinement and validation	https://singlecell.broadinstitute.org/single_cell/study/SCP2489/large-scale-single-nuclei-profiling-identifies-role-for-atrnl1-in-atrial-fibrillation
-GSE238242	Human LAA single-nucleus multiome	Homo sapiens	Left atrial appendage	7	3.0	4.0	11986 nuclei	Completed AF-specific cell-state refinement and orthogonal module-interpretability validation	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE238242

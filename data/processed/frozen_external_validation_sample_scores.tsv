@@ -1,0 +1,763 @@
+sample	score	module	n_genes	condition	sex	dataset	population
+AF10	0.0258256042246614	electrical_myocyte_axis	11	SR	Female	CTSN	
+AF11	0.338735897890237	electrical_myocyte_axis	11	SR	Female	CTSN	
+AF12	-0.224476616210477	electrical_myocyte_axis	11	AF	Female	CTSN	
+AF13	0.203052355272558	electrical_myocyte_axis	11	SR	Male	CTSN	
+AF14	-0.744790128560009	electrical_myocyte_axis	11	SR	Male	CTSN	
+AF15	0.040736543466843	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF18	0.155522368691905	electrical_myocyte_axis	11	SR	Male	CTSN	
+AF19	-0.0848943968224721	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF2	0.220636364315952	electrical_myocyte_axis	11	SR	Female	CTSN	
+AF20	0.491216774631939	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF22	0.0559795624079311	electrical_myocyte_axis	11	SR	Male	CTSN	
+AF23	0.270336730601115	electrical_myocyte_axis	11	SR	Male	CTSN	
+AF24	0.069086539657755	electrical_myocyte_axis	11	AF	Female	CTSN	
+AF25	0.151725889282828	electrical_myocyte_axis	11	SR	Male	CTSN	
+AF28	0.246183794525795	electrical_myocyte_axis	11	SR	Male	CTSN	
+AF29	-0.259381436369024	electrical_myocyte_axis	11	AF	Female	CTSN	
+AF3	-0.0432753279278056	electrical_myocyte_axis	11	SR	Male	CTSN	
+AF30	0.0778291620924061	electrical_myocyte_axis	11	SR	Male	CTSN	
+AF31	0.125068569674744	electrical_myocyte_axis	11	SR	Female	CTSN	
+AF32	-0.0364625724865867	electrical_myocyte_axis	11	AF	Female	CTSN	
+AF33	-0.638680262052613	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF34	0.521514212329642	electrical_myocyte_axis	11	SR	Male	CTSN	
+AF35	0.204437476098927	electrical_myocyte_axis	11	AF	Female	CTSN	
+AF36	-0.932941711999322	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF37	0.590592876964611	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF38	0.0114519395942158	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF39	0.0160151071264732	electrical_myocyte_axis	11	SR	Female	CTSN	
+AF4	0.606808263412305	electrical_myocyte_axis	11	SR	Male	CTSN	
+AF40	-0.38581974334165	electrical_myocyte_axis	11	SR	Female	CTSN	
+AF41	-0.677649010503943	electrical_myocyte_axis	11	AF	Female	CTSN	
+AF42	0.796921288983262	electrical_myocyte_axis	11	SR	Female	CTSN	
+AF43	0.503625720844014	electrical_myocyte_axis	11	SR	Female	CTSN	
+AF44	0.0559841880570366	electrical_myocyte_axis	11	SR	Male	CTSN	
+AF45	0.0109061834244818	electrical_myocyte_axis	11	SR	Male	CTSN	
+AF46	0.541051730514938	electrical_myocyte_axis	11	SR	Female	CTSN	
+AF48	0.347986031415898	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF49	-0.17156486971793	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF50	0.555396631091293	electrical_myocyte_axis	11	SR	Male	CTSN	
+AF52	0.391860122872932	electrical_myocyte_axis	11	SR	Male	CTSN	
+AF53	-0.27078691760008	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF54	0.333517705882904	electrical_myocyte_axis	11	SR	Female	CTSN	
+AF55	0.137241527641144	electrical_myocyte_axis	11	SR	Female	CTSN	
+AF57	-0.264987951903188	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF58	-0.870362153270601	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF59	0.117934490530922	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF6	0.323668466919295	electrical_myocyte_axis	11	AF	Female	CTSN	
+AF60	0.228877132356522	electrical_myocyte_axis	11	SR	Female	CTSN	
+AF61	0.187859030003167	electrical_myocyte_axis	11	SR	Female	CTSN	
+AF62	0.581914925148009	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF63	-0.354619632255638	electrical_myocyte_axis	11	SR	Male	CTSN	
+AF64	0.479064345714706	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF65	1.07088595072616	electrical_myocyte_axis	11	SR	Female	CTSN	
+AF67	0.0698178698020124	electrical_myocyte_axis	11	AF	Female	CTSN	
+AF68	0.022598031976115	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF69	-3.36487746572254	electrical_myocyte_axis	11	SR	Male	CTSN	
+AF70	-0.431124123054231	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF71	0.0533598868580991	electrical_myocyte_axis	11	AF	Female	CTSN	
+AF75	-1.31347305322021	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF80	-0.00799944186120373	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF82	0.177260934383741	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF83	-0.24574028100182	electrical_myocyte_axis	11	AF	Male	CTSN	
+AF9	-0.0865811315281267	electrical_myocyte_axis	11	AF	Female	CTSN	
+AF10	-1.75551520654267	fibrotic_matrix_axis	12	SR	Female	CTSN	
+AF11	-1.38593155058271	fibrotic_matrix_axis	12	SR	Female	CTSN	
+AF12	-0.0975456214427192	fibrotic_matrix_axis	12	AF	Female	CTSN	
+AF13	0.00459872489306698	fibrotic_matrix_axis	12	SR	Male	CTSN	
+AF14	0.231259025712736	fibrotic_matrix_axis	12	SR	Male	CTSN	
+AF15	-0.803065733777968	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF18	-0.418139810334295	fibrotic_matrix_axis	12	SR	Male	CTSN	
+AF19	0.125288315765065	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF2	-0.488564388515126	fibrotic_matrix_axis	12	SR	Female	CTSN	
+AF20	-0.0978902935180752	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF22	-0.50846663954564	fibrotic_matrix_axis	12	SR	Male	CTSN	
+AF23	-0.0353749425282076	fibrotic_matrix_axis	12	SR	Male	CTSN	
+AF24	-0.31331281771177	fibrotic_matrix_axis	12	AF	Female	CTSN	
+AF25	-2.50151084860266e-05	fibrotic_matrix_axis	12	SR	Male	CTSN	
+AF28	0.576111294784821	fibrotic_matrix_axis	12	SR	Male	CTSN	
+AF29	1.31631892892991	fibrotic_matrix_axis	12	AF	Female	CTSN	
+AF3	-0.282076856967034	fibrotic_matrix_axis	12	SR	Male	CTSN	
+AF30	-0.241130535474544	fibrotic_matrix_axis	12	SR	Male	CTSN	
+AF31	0.686473380063955	fibrotic_matrix_axis	12	SR	Female	CTSN	
+AF32	0.334850431351018	fibrotic_matrix_axis	12	AF	Female	CTSN	
+AF33	1.00691626435024	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF34	0.554037959096685	fibrotic_matrix_axis	12	SR	Male	CTSN	
+AF35	-0.623245894824835	fibrotic_matrix_axis	12	AF	Female	CTSN	
+AF36	1.57183601380107	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF37	-1.84262863099506	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF38	0.825193226542155	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF39	0.526962559909757	fibrotic_matrix_axis	12	SR	Female	CTSN	
+AF4	0.224293012034879	fibrotic_matrix_axis	12	SR	Male	CTSN	
+AF40	-0.667084456465568	fibrotic_matrix_axis	12	SR	Female	CTSN	
+AF41	1.47824859373317	fibrotic_matrix_axis	12	AF	Female	CTSN	
+AF42	-1.41762299565626	fibrotic_matrix_axis	12	SR	Female	CTSN	
+AF43	-0.841055860757279	fibrotic_matrix_axis	12	SR	Female	CTSN	
+AF44	-0.427087151605538	fibrotic_matrix_axis	12	SR	Male	CTSN	
+AF45	1.0332003310269	fibrotic_matrix_axis	12	SR	Male	CTSN	
+AF46	1.1143515149412	fibrotic_matrix_axis	12	SR	Female	CTSN	
+AF48	0.84552298671255	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF49	0.330993900952567	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF50	0.089492727631758	fibrotic_matrix_axis	12	SR	Male	CTSN	
+AF52	-0.209483325496534	fibrotic_matrix_axis	12	SR	Male	CTSN	
+AF53	0.504209666255244	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF54	-0.0741633827783215	fibrotic_matrix_axis	12	SR	Female	CTSN	
+AF55	-1.06431973219688	fibrotic_matrix_axis	12	SR	Female	CTSN	
+AF57	0.559721674504202	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF58	1.41039874487716	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF59	0.0226702481244376	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF6	0.37460452672626	fibrotic_matrix_axis	12	AF	Female	CTSN	
+AF60	-2.07198595973081	fibrotic_matrix_axis	12	SR	Female	CTSN	
+AF61	-0.157810495760303	fibrotic_matrix_axis	12	SR	Female	CTSN	
+AF62	-0.567432916416411	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF63	-0.732520952308856	fibrotic_matrix_axis	12	SR	Male	CTSN	
+AF64	0.330308335609529	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF65	-1.33246742982616	fibrotic_matrix_axis	12	SR	Female	CTSN	
+AF67	0.259080173844959	fibrotic_matrix_axis	12	AF	Female	CTSN	
+AF68	-0.382191442258553	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF69	0.72255522994937	fibrotic_matrix_axis	12	SR	Male	CTSN	
+AF70	-0.853903031499444	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF71	-1.73547736037219	fibrotic_matrix_axis	12	AF	Female	CTSN	
+AF75	2.1035146455637	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF80	0.98741523622945	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF82	0.376267424495512	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF83	0.817754758593343	fibrotic_matrix_axis	12	AF	Male	CTSN	
+AF9	0.083070573991612	fibrotic_matrix_axis	12	AF	Female	CTSN	
+AF10	-1.47456268967326	immune_interface_axis	14	SR	Female	CTSN	
+AF11	-0.542135799696097	immune_interface_axis	14	SR	Female	CTSN	
+AF12	0.456504306535614	immune_interface_axis	14	AF	Female	CTSN	
+AF13	0.264178775454056	immune_interface_axis	14	SR	Male	CTSN	
+AF14	0.68847361905523	immune_interface_axis	14	SR	Male	CTSN	
+AF15	-0.738535546835402	immune_interface_axis	14	AF	Male	CTSN	
+AF18	-0.601128314483843	immune_interface_axis	14	SR	Male	CTSN	
+AF19	-0.346377915170825	immune_interface_axis	14	AF	Male	CTSN	
+AF2	-0.840127003632143	immune_interface_axis	14	SR	Female	CTSN	
+AF20	-0.135076303159024	immune_interface_axis	14	AF	Male	CTSN	
+AF22	-0.841443628526989	immune_interface_axis	14	SR	Male	CTSN	
+AF23	-0.556893163347809	immune_interface_axis	14	SR	Male	CTSN	
+AF24	-0.558114464625293	immune_interface_axis	14	AF	Female	CTSN	
+AF25	-0.232182466538827	immune_interface_axis	14	SR	Male	CTSN	
+AF28	-0.00992174554772431	immune_interface_axis	14	SR	Male	CTSN	
+AF29	1.05651903858383	immune_interface_axis	14	AF	Female	CTSN	
+AF3	-0.939565730474611	immune_interface_axis	14	SR	Male	CTSN	
+AF30	0.210592568299449	immune_interface_axis	14	SR	Male	CTSN	
+AF31	0.263088447526363	immune_interface_axis	14	SR	Female	CTSN	
+AF32	0.56232680539241	immune_interface_axis	14	AF	Female	CTSN	
+AF33	1.37282911839217	immune_interface_axis	14	AF	Male	CTSN	
+AF34	-0.151835810376224	immune_interface_axis	14	SR	Male	CTSN	
+AF35	-0.706132061746145	immune_interface_axis	14	AF	Female	CTSN	
+AF36	1.12949397934617	immune_interface_axis	14	AF	Male	CTSN	
+AF37	-1.24522504258757	immune_interface_axis	14	AF	Male	CTSN	
+AF38	0.611163870455836	immune_interface_axis	14	AF	Male	CTSN	
+AF39	0.524277668135718	immune_interface_axis	14	SR	Female	CTSN	
+AF4	-0.146173888948935	immune_interface_axis	14	SR	Male	CTSN	
+AF40	0.223828619963852	immune_interface_axis	14	SR	Female	CTSN	
+AF41	1.58223856990919	immune_interface_axis	14	AF	Female	CTSN	
+AF42	-1.26063274734733	immune_interface_axis	14	SR	Female	CTSN	
+AF43	-0.687115124241019	immune_interface_axis	14	SR	Female	CTSN	
+AF44	-0.841974479077656	immune_interface_axis	14	SR	Male	CTSN	
+AF45	0.683773444363646	immune_interface_axis	14	SR	Male	CTSN	
+AF46	0.653762894962668	immune_interface_axis	14	SR	Female	CTSN	
+AF48	0.0570113061471621	immune_interface_axis	14	AF	Male	CTSN	
+AF49	-0.223172647710062	immune_interface_axis	14	AF	Male	CTSN	
+AF50	-0.290924444342947	immune_interface_axis	14	SR	Male	CTSN	
+AF52	0.0810083505991306	immune_interface_axis	14	SR	Male	CTSN	
+AF53	0.861624521833488	immune_interface_axis	14	AF	Male	CTSN	
+AF54	0.42366083140453	immune_interface_axis	14	SR	Female	CTSN	
+AF55	-0.398951228614048	immune_interface_axis	14	SR	Female	CTSN	
+AF57	0.736172716074483	immune_interface_axis	14	AF	Male	CTSN	
+AF58	0.825442315837511	immune_interface_axis	14	AF	Male	CTSN	
+AF59	0.162229926283882	immune_interface_axis	14	AF	Male	CTSN	
+AF6	0.378542473565382	immune_interface_axis	14	AF	Female	CTSN	
+AF60	-1.18691118565087	immune_interface_axis	14	SR	Female	CTSN	
+AF61	-0.374510337202093	immune_interface_axis	14	SR	Female	CTSN	
+AF62	-0.638048000225361	immune_interface_axis	14	AF	Male	CTSN	
+AF63	-1.11487042398854	immune_interface_axis	14	SR	Male	CTSN	
+AF64	-0.242070167324418	immune_interface_axis	14	AF	Male	CTSN	
+AF65	-1.19216323524116	immune_interface_axis	14	SR	Female	CTSN	
+AF67	0.121464932518365	immune_interface_axis	14	AF	Female	CTSN	
+AF68	-0.306937118752517	immune_interface_axis	14	AF	Male	CTSN	
+AF69	1.91181796512109	immune_interface_axis	14	SR	Male	CTSN	
+AF70	-0.591427676260592	immune_interface_axis	14	AF	Male	CTSN	
+AF71	-1.03714462799055	immune_interface_axis	14	AF	Female	CTSN	
+AF75	3.87930597433231	immune_interface_axis	14	AF	Male	CTSN	
+AF80	0.0980439171833658	immune_interface_axis	14	AF	Male	CTSN	
+AF82	-0.290563605535469	immune_interface_axis	14	AF	Male	CTSN	
+AF83	1.00994273018004	immune_interface_axis	14	AF	Male	CTSN	
+AF9	-0.0864710625815888	immune_interface_axis	14	AF	Female	CTSN	
+Sample0	-0.0267993493453011	electrical_myocyte_axis	11	AF	Female	GSE69890	African ancestry
+Sample36	-0.0170514193476987	electrical_myocyte_axis	11	SR	Male	GSE69890	African ancestry
+Sample44	-0.375906418274222	electrical_myocyte_axis	11	AF	Female	GSE69890	African ancestry
+Sample49	0.0258856916589466	electrical_myocyte_axis	11	AF	Male	GSE69890	African ancestry
+Sample91	0.0911073773762641	electrical_myocyte_axis	11	AF	Male	GSE69890	African ancestry
+Sample100	-0.0101572715787754	electrical_myocyte_axis	11	AF	Male	GSE69890	African ancestry
+Sample105	0.403460903067123	electrical_myocyte_axis	11	SR	Female	GSE69890	African ancestry
+Sample118	0.352678675209718	electrical_myocyte_axis	11	AF	Male	GSE69890	African ancestry
+Sample124	0.555238697602297	electrical_myocyte_axis	11	SR	Male	GSE69890	African ancestry
+Sample127	-0.0598305630275227	electrical_myocyte_axis	11	SR	Male	GSE69890	African ancestry
+Sample139	-0.0643642828473328	electrical_myocyte_axis	11	AF	Male	GSE69890	African ancestry
+Sample143	0.535902314323072	electrical_myocyte_axis	11	AF	Female	GSE69890	African ancestry
+Sample156	0.0104681500375591	electrical_myocyte_axis	11	SR	Male	GSE69890	African ancestry
+Sample176	-0.431223488987721	electrical_myocyte_axis	11	AF	Male	GSE69890	African ancestry
+Sample181	-0.0035942081397389	electrical_myocyte_axis	11	AF	Male	GSE69890	African ancestry
+Sample196	0.609229495834206	electrical_myocyte_axis	11	AF	Female	GSE69890	African ancestry
+Sample201	0.598499185423145	electrical_myocyte_axis	11	SR	Male	GSE69890	African ancestry
+Sample215	0.192468354784841	electrical_myocyte_axis	11	SR	Male	GSE69890	African ancestry
+Sample237	0.212210719224334	electrical_myocyte_axis	11	SR	Female	GSE69890	African ancestry
+Sample248	-0.547118365957932	electrical_myocyte_axis	11	SR	Female	GSE69890	African ancestry
+Sample258	-0.617690074947324	electrical_myocyte_axis	11	AF	Male	GSE69890	African ancestry
+Sample1	0.377944489653072	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample2	-0.388729514125041	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample3	0.158333045885704	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample5	0.102719686601486	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample7	-0.0734612796536166	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample9	0.450355870643085	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample11	0.267889472707076	electrical_myocyte_axis	11	SR	Male	GSE69890	European ancestry
+Sample12	-0.0243222521151837	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample13	-0.204899172403098	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample14	-0.304269031167837	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample16	0.579292367363597	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample17	0.336954851868756	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample19	0.450158396709069	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample20	0.00869148482379376	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample21	-0.374733785072735	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample22	-0.692395083852725	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample27	0.245715256060627	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample29	0.134779053180117	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample32	0.0226995469226802	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample35	0.386494950041399	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample37	0.199154590165467	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample38	-0.430087271783811	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample41	0.0851964337362403	electrical_myocyte_axis	11	SR	Male	GSE69890	European ancestry
+Sample43	-1.18711765237635	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample46	-0.393814983554581	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample47	-0.0760718305951694	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample48	-0.784696327886523	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample50	0.168559056313937	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample52	0.438063450076728	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample54	0.0136169935053903	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample55	0.12405036184095	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample56	0.290929169651394	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample57	-0.461622083543643	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample58	0.0342369390278306	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample60	-0.218542456760009	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample61	-0.0476287765623848	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample62	0.190621220371222	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample63	-0.0653429934744005	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample64	-0.154901579462229	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample66	-1.71458464269996	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample67	0.223989603911656	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample68	-0.0328609347451541	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample69	0.1040240227531	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample70	-1.11935526516804	electrical_myocyte_axis	11	SR	Male	GSE69890	European ancestry
+Sample71	0.0456825160112928	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample72	0.0661877030693887	electrical_myocyte_axis	11	SR	Male	GSE69890	European ancestry
+Sample73	0.376307007305476	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample75	0.394127884531554	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample77	0.407430012068662	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample82	0.39541524718113	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample83	-0.00822926059372566	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample84	-0.54520939291094	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample89	0.223094200959023	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample90	0.00383895392153983	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample92	0.227586262638004	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample93	-0.31533295242798	electrical_myocyte_axis	11	SR	Male	GSE69890	European ancestry
+Sample96	0.453745998504134	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample98	-0.402038299913054	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample99	0.315852412298756	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample103	0.272456713790873	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample107	0.125087674965166	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample108	0.0974539731653296	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample110	-0.244841329071705	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample111	0.55602388427943	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample112	-0.191310188958393	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample113	0.346597861828401	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample114	0.257839649332116	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample115	-0.155443777038237	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample119	-0.663629483021703	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample120	-0.0361004607106612	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample121	0.254497528771307	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample125	-0.290644982291137	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample128	0.336347586428227	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample130	0.41730400241702	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample131	0.656308049612519	electrical_myocyte_axis	11	SR	Male	GSE69890	European ancestry
+Sample132	0.330032274042047	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample133	-0.31112423433152	electrical_myocyte_axis	11	SR	Male	GSE69890	European ancestry
+Sample134	-0.233060238016698	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample135	0.0575313501378145	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample136	0.841431283381392	electrical_myocyte_axis	11	SR	Male	GSE69890	European ancestry
+Sample137	0.0578418383508899	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample138	0.617821102577685	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample141	-0.0646350630956958	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample142	0.709120315001957	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample144	0.309556162561341	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample154	-0.395033321258381	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample157	-0.0207299002889202	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample158	-0.323213507757992	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample159	0.358463625032482	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample161	-0.0440256135662611	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample164	-0.227612496938347	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample167	-0.136061465258034	electrical_myocyte_axis	11	SR	Male	GSE69890	European ancestry
+Sample169	0.278802802404946	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample179	0.418380829147604	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample180	-0.507518122578901	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample182	0.772744174975344	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample184	0.363758061417483	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample185	-0.0850415975697994	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample186	0.0147938197083303	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample188	-0.786594913419177	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample189	-0.128469979333984	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample190	0.295733571113271	electrical_myocyte_axis	11	SR	Male	GSE69890	European ancestry
+Sample191	0.275145526951162	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample193	0.067133470413456	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample195	0.121234440751525	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample197	0.0510601859591337	electrical_myocyte_axis	11	SR	Male	GSE69890	European ancestry
+Sample200	-0.156805383745444	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample204	0.582945274146158	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample205	0.255123051518547	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample206	0.209719653160488	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample209	-0.519834206752949	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample211	-0.260112466442008	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample212	0.398668643143083	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample213	0.33484139078809	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample217	-0.122120084156557	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample218	-0.0280847627524788	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample220	-0.393904217276488	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample221	-0.230697369134873	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample224	-0.516553422408817	electrical_myocyte_axis	11	SR	Male	GSE69890	European ancestry
+Sample227	0.0457593516822272	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample229	0.491758806666216	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample230	-1.59188826563202	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample232	0.0992682494715036	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample233	0.234258847953347	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample234	-0.635121216106997	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample235	-0.0181859437206076	electrical_myocyte_axis	11	SR	Male	GSE69890	European ancestry
+Sample236	0.525776415373199	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample238	-0.977561511528189	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample239	0.607285598186587	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample241	-1.60393279087673	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample243	-0.0911165440568144	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample244	0.0154929259337806	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample245	0.135463430521275	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample247	0.362074736605159	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample253	-0.50082843774034	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample254	0.290703425716838	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample255	-0.213010955946509	electrical_myocyte_axis	11	SR	Male	GSE69890	European ancestry
+Sample256	0.0099221067837402	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample257	0.700749651711032	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample259	0.254096624775376	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample260	0.0772935876609075	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample261	0.000193883166426515	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample262	0.7575713977366	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample264	0.635509839621067	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample266	-0.491222713420123	electrical_myocyte_axis	11	SR	Male	GSE69890	European ancestry
+Sample267	-0.0272072187859219	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample268	0.0764647939443151	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample270	0.0081651606117377	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample272	-0.331186986482473	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample275	-0.290710603806418	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample277	-1.10512497549113	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample278	-2.03937060907437	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample279	-0.11669448390758	electrical_myocyte_axis	11	SR	Male	GSE69890	European ancestry
+Sample280	0.16286622173675	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample282	-0.124253192379511	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample283	0.116711872360679	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample284	0.359059966019374	electrical_myocyte_axis	11	AF	Female	GSE69890	European ancestry
+Sample286	0.288641985170374	electrical_myocyte_axis	11	AF	Male	GSE69890	European ancestry
+Sample287	0.216824573905241	electrical_myocyte_axis	11	SR	Female	GSE69890	European ancestry
+Sample0	0.820325496200324	fibrotic_matrix_axis	12	AF	Female	GSE69890	African ancestry
+Sample36	-0.25835622846111	fibrotic_matrix_axis	12	SR	Male	GSE69890	African ancestry
+Sample44	1.31746294130248	fibrotic_matrix_axis	12	AF	Female	GSE69890	African ancestry
+Sample49	0.491359601744162	fibrotic_matrix_axis	12	AF	Male	GSE69890	African ancestry
+Sample91	0.385146605144113	fibrotic_matrix_axis	12	AF	Male	GSE69890	African ancestry
+Sample100	-0.221280731028934	fibrotic_matrix_axis	12	AF	Male	GSE69890	African ancestry
+Sample105	-0.0665136512816224	fibrotic_matrix_axis	12	SR	Female	GSE69890	African ancestry
+Sample118	1.07445794890295	fibrotic_matrix_axis	12	AF	Male	GSE69890	African ancestry
+Sample124	-0.941263244098663	fibrotic_matrix_axis	12	SR	Male	GSE69890	African ancestry
+Sample127	0.816567511970772	fibrotic_matrix_axis	12	SR	Male	GSE69890	African ancestry
+Sample139	0.301525220354964	fibrotic_matrix_axis	12	AF	Male	GSE69890	African ancestry
+Sample143	-1.32890191537164	fibrotic_matrix_axis	12	AF	Female	GSE69890	African ancestry
+Sample156	1.0748997869103	fibrotic_matrix_axis	12	SR	Male	GSE69890	African ancestry
+Sample176	1.62950449550211	fibrotic_matrix_axis	12	AF	Male	GSE69890	African ancestry
+Sample181	0.71810893368827	fibrotic_matrix_axis	12	AF	Male	GSE69890	African ancestry
+Sample196	0.419128280032832	fibrotic_matrix_axis	12	AF	Female	GSE69890	African ancestry
+Sample201	-0.670552683176822	fibrotic_matrix_axis	12	SR	Male	GSE69890	African ancestry
+Sample215	0.0253558746959434	fibrotic_matrix_axis	12	SR	Male	GSE69890	African ancestry
+Sample237	0.749200522779801	fibrotic_matrix_axis	12	SR	Female	GSE69890	African ancestry
+Sample248	0.522442004129928	fibrotic_matrix_axis	12	SR	Female	GSE69890	African ancestry
+Sample258	0.734827121438588	fibrotic_matrix_axis	12	AF	Male	GSE69890	African ancestry
+Sample1	-0.248112369312369	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample2	1.01000524851478	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample3	-0.936467955924774	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample5	0.608892981845327	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample7	-0.328979766736672	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample9	-0.00455979362092383	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample11	-0.101995101371234	fibrotic_matrix_axis	12	SR	Male	GSE69890	European ancestry
+Sample12	-0.173404420653857	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample13	-0.0582361264476026	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample14	0.375505859441188	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample16	-0.0305225707830712	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample17	-0.0214744122494998	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample19	-0.908785409086836	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample20	-0.249531538718478	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample21	-0.503949083766201	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample22	-1.65472104819407	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample27	-0.373061905503844	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample29	-0.223620803637444	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample32	0.997714716608506	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample35	0.698399094533827	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample37	-2.48677898063225	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample38	0.480999142474154	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample41	0.474216803408023	fibrotic_matrix_axis	12	SR	Male	GSE69890	European ancestry
+Sample43	1.0374405513932	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample46	0.517106162480797	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample47	-0.503658994939446	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample48	1.53574199384319	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample50	-0.687807291165941	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample52	-0.470879429499943	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample54	0.321010416130939	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample55	0.0711386780061469	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample56	-0.0622539753906023	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample57	1.08049203972229	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample58	-0.259961987793562	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample60	0.845189072808315	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample61	0.692239508856496	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample62	0.00770433631055427	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample63	-0.91392501104682	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample64	0.273535832863979	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample66	0.882223841400198	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample67	-0.214432561029352	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample68	0.315679311548047	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample69	0.323510019293916	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample70	0.957374797758671	fibrotic_matrix_axis	12	SR	Male	GSE69890	European ancestry
+Sample71	-0.153931091510553	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample72	-0.24382179929986	fibrotic_matrix_axis	12	SR	Male	GSE69890	European ancestry
+Sample73	-0.825660629296602	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample75	-0.373761207088978	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample77	-0.511590774908041	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample82	-1.30103477207739	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample83	0.57089409743393	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample84	0.182576704588854	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample89	-1.36701589282325	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample90	0.430484121297305	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample92	-0.737710496490064	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample93	1.28814837018543	fibrotic_matrix_axis	12	SR	Male	GSE69890	European ancestry
+Sample96	-0.895737450828205	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample98	1.0695599075087	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample99	-0.44804566370869	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample103	-0.451999063203061	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample107	0.211124950028201	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample108	-2.31388750975753	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample110	0.76437490365768	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample111	0.220280088613293	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample112	-0.845840994596442	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample113	-0.336624973779313	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample114	-0.197633563295061	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample115	0.959288355276309	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample119	0.335433759112893	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample120	0.595317370254098	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample121	-0.138989559002541	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample125	-0.977930038051001	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample128	0.0441777635615646	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample130	0.0885591231406745	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample131	-0.515757700733113	fibrotic_matrix_axis	12	SR	Male	GSE69890	European ancestry
+Sample132	0.509387220220507	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample133	1.06642200969075	fibrotic_matrix_axis	12	SR	Male	GSE69890	European ancestry
+Sample134	-0.735482242755919	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample135	-0.186753937382146	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample136	-1.12030893405392	fibrotic_matrix_axis	12	SR	Male	GSE69890	European ancestry
+Sample137	-0.897321699980088	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample138	0.700977164165994	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample141	1.44402027401485	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample142	-0.270870973551603	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample144	-0.106569426411931	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample154	0.857277616959774	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample157	0.538701376488548	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample158	0.768153597288851	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample159	0.0272605790835805	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample161	-0.141924054293706	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample164	-1.1991829782053	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample167	0.741511584433572	fibrotic_matrix_axis	12	SR	Male	GSE69890	European ancestry
+Sample169	0.326272661633072	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample179	-2.53673211719845	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample180	-0.530175767216236	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample182	-2.61603728591339	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample184	0.099738129728208	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample185	0.431997347407415	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample186	-0.685960941457562	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample188	0.33042462170891	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample189	-0.670267552429019	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample190	-0.396698206345871	fibrotic_matrix_axis	12	SR	Male	GSE69890	European ancestry
+Sample191	0.302972613403462	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample193	-0.0295955252078852	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample195	-0.132838744766376	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample197	0.702887876364745	fibrotic_matrix_axis	12	SR	Male	GSE69890	European ancestry
+Sample200	0.0317805851511912	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample204	-1.25512628623946	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample205	0.413034363054755	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample206	-0.269511187010232	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample209	0.880667372579972	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample211	0.901220001016901	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample212	-0.5596969738037	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample213	0.25860778174603	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample217	-1.20581196931727	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample218	-0.0843224484380919	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample220	0.339827023439089	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample221	-0.127520904160886	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample224	-0.215729270901246	fibrotic_matrix_axis	12	SR	Male	GSE69890	European ancestry
+Sample227	0.871718585722977	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample229	-1.06620457866151	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample230	-0.208148980278162	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample232	0.354484716787049	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample233	0.0530927272823851	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample234	-4.29098724094762	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample235	0.720984948776517	fibrotic_matrix_axis	12	SR	Male	GSE69890	European ancestry
+Sample236	-0.26146294973015	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample238	0.362386924712236	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample239	-0.644594960224178	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample241	0.717101926982199	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample243	0.331514736550575	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample244	-0.0387473952305628	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample245	0.564686083102571	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample247	-0.105744541777611	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample253	0.13205198395126	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample254	0.232063858715617	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample255	0.782621222161467	fibrotic_matrix_axis	12	SR	Male	GSE69890	European ancestry
+Sample256	1.17691505071706	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample257	-1.1443434474702	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample259	0.552767007673939	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample260	0.57914152361411	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample261	0.888267667305682	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample262	-1.42683405212307	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample264	-0.423842341878507	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample266	-0.426909140203698	fibrotic_matrix_axis	12	SR	Male	GSE69890	European ancestry
+Sample267	0.618536966653156	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample268	0.660936767839849	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample270	-0.00532388869089631	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample272	0.382718806146719	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample275	0.142743473341248	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample277	0.151515602133304	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample278	-1.70426525376869	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample279	0.263381647191132	fibrotic_matrix_axis	12	SR	Male	GSE69890	European ancestry
+Sample280	0.43181621275663	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample282	-0.103497877603869	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample283	0.941688296684575	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample284	0.455128308755942	fibrotic_matrix_axis	12	AF	Female	GSE69890	European ancestry
+Sample286	0.229782756344497	fibrotic_matrix_axis	12	AF	Male	GSE69890	European ancestry
+Sample287	-0.2515336231793	fibrotic_matrix_axis	12	SR	Female	GSE69890	European ancestry
+Sample0	0.255148188390323	immune_interface_axis	13	AF	Female	GSE69890	African ancestry
+Sample36	-0.208285022182923	immune_interface_axis	13	SR	Male	GSE69890	African ancestry
+Sample44	0.324318359582951	immune_interface_axis	13	AF	Female	GSE69890	African ancestry
+Sample49	-0.232897591699488	immune_interface_axis	13	AF	Male	GSE69890	African ancestry
+Sample91	0.199377228222179	immune_interface_axis	13	AF	Male	GSE69890	African ancestry
+Sample100	1.265341357618	immune_interface_axis	13	AF	Male	GSE69890	African ancestry
+Sample105	0.477176472417065	immune_interface_axis	13	SR	Female	GSE69890	African ancestry
+Sample118	0.976817059837346	immune_interface_axis	13	AF	Male	GSE69890	African ancestry
+Sample124	-0.520324705022767	immune_interface_axis	13	SR	Male	GSE69890	African ancestry
+Sample127	-0.228125378565175	immune_interface_axis	13	SR	Male	GSE69890	African ancestry
+Sample139	1.64922150667458	immune_interface_axis	13	AF	Male	GSE69890	African ancestry
+Sample143	-0.790951706831449	immune_interface_axis	13	AF	Female	GSE69890	African ancestry
+Sample156	0.288402621947624	immune_interface_axis	13	SR	Male	GSE69890	African ancestry
+Sample176	1.47195579560302	immune_interface_axis	13	AF	Male	GSE69890	African ancestry
+Sample181	0.323428049799306	immune_interface_axis	13	AF	Male	GSE69890	African ancestry
+Sample196	-0.0417388308208793	immune_interface_axis	13	AF	Female	GSE69890	African ancestry
+Sample201	-0.450861333078444	immune_interface_axis	13	SR	Male	GSE69890	African ancestry
+Sample215	0.621684868457833	immune_interface_axis	13	SR	Male	GSE69890	African ancestry
+Sample237	0.424238326350177	immune_interface_axis	13	SR	Female	GSE69890	African ancestry
+Sample248	0.482111689184319	immune_interface_axis	13	SR	Female	GSE69890	African ancestry
+Sample258	1.32896499511925	immune_interface_axis	13	AF	Male	GSE69890	African ancestry
+Sample1	0.108599643162845	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample2	0.278242223930998	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample3	0.398388840226412	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample5	-0.0215542433164568	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample7	-0.471546098760019	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample9	0.0179748311732972	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample11	-0.630095881028858	immune_interface_axis	13	SR	Male	GSE69890	European ancestry
+Sample12	0.180023546561504	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample13	0.650984340465003	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample14	0.33809389033131	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample16	-0.807967440153329	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample17	0.273096716097121	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample19	-0.966656300242278	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample20	-0.592185247047638	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample21	-0.300249830285089	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample22	-1.01621497160933	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample27	-0.691634005370929	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample29	-0.180028052284758	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample32	0.699280060663796	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample35	0.334470179426843	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample37	-1.99296471047569	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample38	1.17520704450123	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample41	-0.321141170478047	immune_interface_axis	13	SR	Male	GSE69890	European ancestry
+Sample43	2.28362763614614	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample46	0.626333416693032	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample47	-0.434113237494803	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample48	2.93139851102172	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample50	-0.659808099693943	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample52	-0.602265590494663	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample54	-0.211959412567273	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample55	0.056784145656957	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample56	0.220682907754629	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample57	0.991580956491596	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample58	0.130391968253384	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample60	0.0997843173316937	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample61	0.793203792904157	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample62	0.00841778601233279	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample63	-0.218789607488919	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample64	0.677282545707451	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample66	1.72944804157446	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample67	0.0573832319921447	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample68	-0.00349851481988379	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample69	0.26429289159334	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample70	1.24503162450466	immune_interface_axis	13	SR	Male	GSE69890	European ancestry
+Sample71	-0.306969798481802	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample72	-0.250092997454416	immune_interface_axis	13	SR	Male	GSE69890	European ancestry
+Sample73	-1.43489122684066	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample75	-0.406397091376549	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample77	-0.786261157814607	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample82	-0.617843965022955	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample83	0.00434735457619203	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample84	0.563448257539348	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample89	-0.865291208156725	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample90	0.47410788272413	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample92	-1.02815277252484	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample93	0.79357439901973	immune_interface_axis	13	SR	Male	GSE69890	European ancestry
+Sample96	-0.796918422902899	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample98	0.736459394249603	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample99	-0.824724711952726	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample103	-0.388068976757676	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample107	0.413223389960946	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample108	-0.985030576454283	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample110	0.149099768972163	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample111	-0.562174760693455	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample112	-0.397492932845536	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample113	-0.432176375283169	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample114	-0.665347385455364	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample115	0.665397520846509	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample119	0.554364787920732	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample120	0.557621763980502	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample121	0.241007792488187	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample125	-0.16288747524892	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample128	-0.271136060903287	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample130	-0.266342056348899	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample131	-0.363112901286632	immune_interface_axis	13	SR	Male	GSE69890	European ancestry
+Sample132	0.358697891967745	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample133	0.220609260518845	immune_interface_axis	13	SR	Male	GSE69890	European ancestry
+Sample134	-1.2873185732272	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample135	-0.172817824457127	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample136	-1.28640558100585	immune_interface_axis	13	SR	Male	GSE69890	European ancestry
+Sample137	-0.355927649489827	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample138	1.09929558113522	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample141	0.640693146473539	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample142	-0.808636688603557	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample144	-1.05308353580646	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample154	0.439335979142262	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample157	0.45830269071972	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample158	1.45781109331766	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample159	-0.166977636944737	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample161	0.0566629752878541	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample164	-1.3117672903175	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample167	0.77053166117837	immune_interface_axis	13	SR	Male	GSE69890	European ancestry
+Sample169	-0.684404154134511	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample179	-2.21920154141747	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample180	-0.240666412935974	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample182	-0.870014747964725	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample184	-0.405416538355251	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample185	0.236284576601382	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample186	-0.570812638464664	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample188	0.764279484681371	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample189	-0.488736452761563	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample190	-0.67264482075438	immune_interface_axis	13	SR	Male	GSE69890	European ancestry
+Sample191	0.0861322886963954	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample193	-0.277075331990852	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample195	-0.156684736511424	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample197	-0.0779751294269036	immune_interface_axis	13	SR	Male	GSE69890	European ancestry
+Sample200	-0.0988208232990401	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample204	-1.01451191425141	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample205	-0.375565012062317	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample206	-0.385241847761563	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample209	0.930564004202737	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample211	1.03556719779779	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample212	-0.6543368491266	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample213	-0.275415820744168	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample217	-1.48505604824956	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample218	0.381636830929775	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample220	-0.458653257465938	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample221	0.453952334116004	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample224	-0.668922362296526	immune_interface_axis	13	SR	Male	GSE69890	European ancestry
+Sample227	0.135759332915906	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample229	-0.992127757677579	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample230	1.37858605482273	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample232	0.395057226153316	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample233	-0.123015030902108	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample234	-2.66405209873487	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample235	-0.117169766419267	immune_interface_axis	13	SR	Male	GSE69890	European ancestry
+Sample236	-0.628162519778812	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample238	1.40837827569852	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample239	-1.09983239797567	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample241	1.64633551356661	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample243	1.18305560469589	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample244	-0.284909774039889	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample245	-0.289455946102391	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample247	-1.06020237947601	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample253	0.622086582650058	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample254	0.0986725234616711	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample255	0.683053274218177	immune_interface_axis	13	SR	Male	GSE69890	European ancestry
+Sample256	1.64325716063764	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample257	-1.21199410388221	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample259	-0.349919079891956	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample260	0.289679854816495	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample261	0.151620638101558	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample262	-1.19447191956896	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample264	-0.756635183389541	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample266	-0.0361727138446972	immune_interface_axis	13	SR	Male	GSE69890	European ancestry
+Sample267	0.543200577895824	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample268	0.391464092510825	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample270	0.375193287968723	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample272	0.334009868970195	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample275	0.21917790481885	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample277	1.31556948941167	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+Sample278	-0.411103238938215	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample279	0.583092697498139	immune_interface_axis	13	SR	Male	GSE69890	European ancestry
+Sample280	0.78510645579327	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample282	-0.117594044374907	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample283	0.387689938444111	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample284	-0.357565174231954	immune_interface_axis	13	AF	Female	GSE69890	European ancestry
+Sample286	-0.446215342579475	immune_interface_axis	13	AF	Male	GSE69890	European ancestry
+Sample287	-0.700387746222765	immune_interface_axis	13	SR	Female	GSE69890	European ancestry
+AGZ	-0.404058934090262	electrical_myocyte_axis	6	SR		GSE135445_EAT	
+BYP	-0.124197999465039	electrical_myocyte_axis	6	SR		GSE135445_EAT	
+LJ	0.578149799209517	electrical_myocyte_axis	6	SR		GSE135445_EAT	
+LSQ	0.242866560046982	electrical_myocyte_axis	6	AF		GSE135445_EAT	
+QP	1.00313075304601	electrical_myocyte_axis	6	AF		GSE135445_EAT	
+SHY	0.543671384272248	electrical_myocyte_axis	6	AF		GSE135445_EAT	
+SSF	-0.157331732079802	electrical_myocyte_axis	6	SR		GSE135445_EAT	
+SYL	0.0160625561721956	electrical_myocyte_axis	6	SR		GSE135445_EAT	
+THY	-0.398453036399208	electrical_myocyte_axis	6	AF		GSE135445_EAT	
+XJQ	-0.231263167959591	electrical_myocyte_axis	6	SR		GSE135445_EAT	
+XXX	-0.593519228101105	electrical_myocyte_axis	6	AF		GSE135445_EAT	
+ZYQ	-0.475056954651952	electrical_myocyte_axis	6	AF		GSE135445_EAT	
+AGZ	0.920208980290455	fibrotic_matrix_axis	11	SR		GSE135445_EAT	
+BYP	0.292562990144053	fibrotic_matrix_axis	11	SR		GSE135445_EAT	
+LJ	1.45536561451058	fibrotic_matrix_axis	11	SR		GSE135445_EAT	
+LSQ	-0.69566982014012	fibrotic_matrix_axis	11	AF		GSE135445_EAT	
+QP	-0.650357729879437	fibrotic_matrix_axis	11	AF		GSE135445_EAT	
+SHY	-1.19541408300811	fibrotic_matrix_axis	11	AF		GSE135445_EAT	
+SSF	-0.292204899940219	fibrotic_matrix_axis	11	SR		GSE135445_EAT	
+SYL	-0.40777551095809	fibrotic_matrix_axis	11	SR		GSE135445_EAT	
+THY	-0.127503700021958	fibrotic_matrix_axis	11	AF		GSE135445_EAT	
+XJQ	0.0878383342995948	fibrotic_matrix_axis	11	SR		GSE135445_EAT	
+XXX	-0.0935924136739387	fibrotic_matrix_axis	11	AF		GSE135445_EAT	
+ZYQ	0.706542238377186	fibrotic_matrix_axis	11	AF		GSE135445_EAT	
+AGZ	-0.413759145772008	immune_interface_axis	14	SR		GSE135445_EAT	
+BYP	-0.205720188138276	immune_interface_axis	14	SR		GSE135445_EAT	
+LJ	0.777348193902159	immune_interface_axis	14	SR		GSE135445_EAT	
+LSQ	-0.443652713456955	immune_interface_axis	14	AF		GSE135445_EAT	
+QP	0.0860569194515395	immune_interface_axis	14	AF		GSE135445_EAT	
+SHY	-1.07182613866045	immune_interface_axis	14	AF		GSE135445_EAT	
+SSF	1.13489417277378	immune_interface_axis	14	SR		GSE135445_EAT	
+SYL	0.931389780090713	immune_interface_axis	14	SR		GSE135445_EAT	
+THY	-0.942293892766033	immune_interface_axis	14	AF		GSE135445_EAT	
+XJQ	-0.269795957677668	immune_interface_axis	14	SR		GSE135445_EAT	
+XXX	-0.266977176344183	immune_interface_axis	14	AF		GSE135445_EAT	
+ZYQ	0.684336146597375	immune_interface_axis	14	AF		GSE135445_EAT	

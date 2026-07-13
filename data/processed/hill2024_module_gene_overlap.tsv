@@ -1,0 +1,2 @@
+gene	celltype	module	N.samples.grp1	N.samples.grp2	logFC.CR	adj.P.Val.CR
+ATRNL1	Cardiomyocytes	atrial_electrical_remodeling_score	18	16	1.5792350520862299	0.0174286404507736

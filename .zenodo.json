@@ -1,7 +1,7 @@
 {
-  "title": "Interpretable spatial modelling of the epicardial adipose-atrial interface in atrial fibrillation",
+  "title": "Cross-atlas spatial transfer separates anatomical substrate from atrial fibrillation association",
   "upload_type": "software",
-  "description": "Code, processed source data, supplementary tables and figure-generation files supporting a public-data analysis of the epicardial adipose-atrial interface in atrial fibrillation. The project integrates GSE261363 GeoMx spatial transcriptomics, GSE263154 paired CITE-seq and GSE238242 single-nucleus data to construct and evaluate an interpretable spatial cell-state model. No new human participant recruitment, specimen collection or hospital record access was performed.",
+  "description": "Code, processed source data, supplementary tables, manuscript files and Python-generated figures supporting a cross-atlas analysis of human atrial spatial biology. Three frozen transcriptomic axes are derived from GSE238242 single-nucleus data, anatomically validated in independent E-MTAB-12975 and GSE218539 Visium atlases, and then transferred without refitting to the four-patient GSE261363 atrial fibrillation GeoMx cohort. GSE263154 and independent bulk cohorts provide orthogonal context and boundary tests. The release distinguishes reproducible anatomical portability from disease association and reports nonconfirmatory results explicitly. No new participant recruitment, specimen collection or identifiable clinical-record access was performed.",
   "creators": [
     {
       "name": "Zhong, Lizhe",
@@ -66,15 +66,17 @@
   ],
   "keywords": [
     "atrial fibrillation",
-    "epicardial adipose tissue",
+    "human atrial atlas",
     "spatial transcriptomics",
+    "cross-atlas transfer",
     "GeoMx",
     "single-nucleus RNA sequencing",
     "CITE-seq",
-    "interpretable model"
+    "interpretable modules",
+    "reproducibility"
   ],
   "license": "cc-by-4.0",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "related_identifiers": [
     {
       "identifier": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261363",
@@ -88,6 +90,26 @@
     },
     {
       "identifier": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE238242",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-12975",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE218539",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE69890",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135445",
       "relation": "isDerivedFrom",
       "resource_type": "dataset"
     }

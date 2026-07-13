@@ -1,0 +1,8 @@
+module	n_requested	n_present	present_genes	missing_genes	score_type	atlas
+electrical_myocyte_axis	11	11	RYR2;CACNA1C;TBX5;ATP2A2;CAMK2D;KCNN2;SCN5A;NPPA;NPPB;GJA1;MYH7		frozen_module	E-MTAB-12975_LA
+fibrotic_matrix_axis	12	12	DCN;COL1A2;FN1;LUM;COL3A1;COL6A2;COL6A1;COL1A1;MMP2;TIMP1;CCN2;THBS2		frozen_module	E-MTAB-12975_LA
+immune_interface_axis	14	14	CD163;CCL5;NKG7;TYROBP;C1QA;TLR2;C1QB;C1QC;CD4;CD3E;FCGR3A;GZMB;CD3D;CD8A		frozen_module	E-MTAB-12975_LA
+fibroblast_anchor	5	5	PDGFRA;COL14A1;COL15A1;C7;FBLN1		anchor	E-MTAB-12975_LA
+immune_anchor	5	5	PTPRC;HLA-DRA;LST1;AIF1;CD68		anchor	E-MTAB-12975_LA
+cardiomyocyte_anchor	5	5	TNNT2;MYH6;ACTC1;PLN;TTN		anchor	E-MTAB-12975_LA
+adipocyte_anchor	5	5	ADIPOQ;PLIN1;FABP4;LPL;CFD		anchor	E-MTAB-12975_LA

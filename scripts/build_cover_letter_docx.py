@@ -16,7 +16,7 @@ SOURCE = ROOT / "submission" / "cover_letter_commsbio.md"
 OUTPUT = ROOT / "submission" / "cover_letter_commsbio.docx"
 
 
-def set_font(run, size=11, bold=False):
+def set_font(run, size=10, bold=False):
     run.font.name = "Arial"
     run._element.rPr.rFonts.set(qn("w:ascii"), "Arial")
     run._element.rPr.rFonts.set(qn("w:hAnsi"), "Arial")
@@ -30,26 +30,26 @@ def configure(doc: Document) -> None:
     section = doc.sections[0]
     section.page_width = Inches(8.5)
     section.page_height = Inches(11)
-    section.top_margin = Inches(1)
-    section.right_margin = Inches(1)
-    section.bottom_margin = Inches(1)
-    section.left_margin = Inches(1)
+    section.top_margin = Inches(0.78)
+    section.right_margin = Inches(0.85)
+    section.bottom_margin = Inches(0.78)
+    section.left_margin = Inches(0.85)
     normal = doc.styles["Normal"]
     normal.font.name = "Arial"
     normal._element.rPr.rFonts.set(qn("w:ascii"), "Arial")
     normal._element.rPr.rFonts.set(qn("w:hAnsi"), "Arial")
     normal._element.rPr.rFonts.set(qn("w:eastAsia"), "Arial")
-    normal.font.size = Pt(11)
+    normal.font.size = Pt(10)
     normal.paragraph_format.space_before = Pt(0)
-    normal.paragraph_format.space_after = Pt(8)
+    normal.paragraph_format.space_after = Pt(5)
     normal.paragraph_format.line_spacing_rule = WD_LINE_SPACING.MULTIPLE
-    normal.paragraph_format.line_spacing = 1.15
+    normal.paragraph_format.line_spacing = 1.05
 
 
 def add_marked_paragraph(doc: Document, line: str) -> None:
     p = doc.add_paragraph()
     if line.startswith("Please consider"):
-        p.paragraph_format.space_before = Pt(10)
+        p.paragraph_format.space_before = Pt(5)
     parts = line.split('"')
     for i, part in enumerate(parts):
         if i % 2 == 0:
@@ -67,7 +67,6 @@ def main() -> None:
     for raw in text.splitlines():
         line = raw.strip()
         if not line:
-            doc.add_paragraph()
             continue
         add_marked_paragraph(doc, line)
     doc.save(OUTPUT)

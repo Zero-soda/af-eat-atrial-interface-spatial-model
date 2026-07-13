@@ -31,6 +31,13 @@ TEAL = (54, 145, 132)
 GOLD = (214, 144, 60)
 PURPLE = (92, 87, 168)
 
+DISPLAY_SCORE_LABELS = {
+    "atrial_fibrotic_substrate_score": "atrial fibrotic substrate",
+    "immune_adipose_border_score": "immune-adipose border",
+    "atrial_electrical_remodeling_score": "atrial electrical remodelling",
+    "arrhythmogenic_niche_score": "composite interface substrate",
+}
+
 
 def load_proto():
     spec = importlib.util.spec_from_file_location("af_proto", SCRIPT)
@@ -255,7 +262,13 @@ def draw_robustness_figure(effect: pd.DataFrame, leaveout: pd.DataFrame, dropout
     d.text((130, 310), f"AF EAT border delta: {key['AF_border_delta_mean']:+.3f}", fill=AF, font=font(30, True))
     d.text((130, 365), f"SR EAT border delta: {key['SR_border_delta_mean']:+.3f}", fill=SR, font=font(30, True))
     d.text((130, 420), f"AF enhancement over SR: {key['AF_enhancement_over_SR']:+.3f}", fill=INK, font=font(27, True))
-    d.text((130, 480), "Composite score is border-enriched in both AF patients.", fill=MUTED, font=font(21))
+    d.multiline_text(
+        (130, 470),
+        "Positive in both AF patients;\ngroup comparison remains exploratory.",
+        fill=MUTED,
+        font=font(21),
+        spacing=6,
+    )
 
     rounded(d, (785, 215, 2105, 540))
     d.text((820, 250), "Leave-one-patient sensitivity", fill=INK, font=font(30, True))
@@ -269,7 +282,7 @@ def draw_robustness_figure(effect: pd.DataFrame, leaveout: pd.DataFrame, dropout
         d.line((x0, y, x0 + w, y), fill=(230, 235, 241), width=3)
         d.ellipse((x - 10, y - 10, x + 10, y + 10), fill=AF)
         d.text((x0 + w + 20, y - 14), f"{row['held_out_patient']}: {row['AF_border_delta_mean']:+.3f}", fill=INK, font=font(20))
-    d.text((820, 500), "All held-out analyses preserve positive AF EAT border enrichment.", fill=MUTED, font=font(21))
+    d.text((820, 500), "Descriptive holdouts remain positive, but one-AF-patient estimates show leverage.", fill=MUTED, font=font(21))
 
     rounded(d, (95, 615, 2105, 1110))
     d.text((130, 655), "Single-gene dropout stability", fill=INK, font=font(30, True))
@@ -286,7 +299,7 @@ def draw_robustness_figure(effect: pd.DataFrame, leaveout: pd.DataFrame, dropout
     target = target[target["tissue_short"] == "EAT"]
     y = 735
     for _, row in target.iterrows():
-        label = row["score"].replace("_score", "").replace("_", " ")
+        label = DISPLAY_SCORE_LABELS.get(row["score"], row["score"].replace("_score", "").replace("_", " "))
         frac = row["AF_border_delta_sign_preserved_fraction"]
         x1, x2 = 650, 1820
         d.text((130, y - 18), label, fill=INK, font=font(22))
@@ -311,8 +324,8 @@ The GSE261363 public spatial model has been upgraded from a descriptive ROI scor
 
 ## Primary Signal
 
-- Composite `arrhythmogenic_niche_score`, AF EAT border-minus-distal mean: {key['AF_border_delta_mean']:+.3f}
-- Composite `arrhythmogenic_niche_score`, SR EAT border-minus-distal mean: {key['SR_border_delta_mean']:+.3f}
+- Composite interface substrate score, AF EAT border-minus-distal mean: {key['AF_border_delta_mean']:+.3f}
+- Composite interface substrate score, SR EAT border-minus-distal mean: {key['SR_border_delta_mean']:+.3f}
 - AF enhancement over SR at the EAT border axis: {key['AF_enhancement_over_SR']:+.3f}
 
 ## Patient Sensitivity
@@ -327,7 +340,7 @@ The GSE261363 public spatial model has been upgraded from a descriptive ROI scor
 
 ## Interpretation
 
-The upgraded analysis supports a cautious but coherent claim: the EAT-atrial interface carries a reproducible spatial substrate signal in public AF GeoMx data, with the strongest current evidence coming from fibrotic substrate and composite arrhythmogenic niche scores. The immune axis remains biologically important but should be validated against CITE-seq/single-cell data before it is made a central manuscript claim.
+The upgraded analysis supports a cautious but coherent claim: the EAT-atrial interface carries a reproducible spatial substrate signal in public AF GeoMx data, with the strongest current evidence coming from fibrotic substrate and composite interface substrate scores. The immune axis remains biologically important but should be validated against CITE-seq/single-cell data before it is made a central manuscript claim.
 
 ## Next Upgrade
 

@@ -1,0 +1,4 @@
+axis	n_frozen_genes	n_present_genes	coverage_fraction	present_genes	missing_genes
+electrical_myocyte_axis	11	11	1.0	RYR2;CACNA1C;TBX5;ATP2A2;CAMK2D;KCNN2;SCN5A;NPPA;NPPB;GJA1;MYH7	
+fibrotic_matrix_axis	12	12	1.0	DCN;COL1A2;FN1;LUM;COL3A1;COL6A2;COL6A1;COL1A1;MMP2;TIMP1;CCN2;THBS2	
+immune_interface_axis	14	9	0.6428571428571429	CD163;TYROBP;C1QA;TLR2;C1QB;C1QC;CD4;FCGR3A;CD8A	CCL5;NKG7;CD3E;GZMB;CD3D

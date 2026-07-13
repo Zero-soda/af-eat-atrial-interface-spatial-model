@@ -1,0 +1,763 @@
+sample	score	module	n_genes	condition	sex	dataset	population
+AF10	-1.50180192799789	atrial_fibrotic_substrate_score	16	SR	Female	CTSN	
+AF11	-1.10459470987346	atrial_fibrotic_substrate_score	16	SR	Female	CTSN	
+AF12	-0.334286565784926	atrial_fibrotic_substrate_score	16	AF	Female	CTSN	
+AF13	-0.0703617156672424	atrial_fibrotic_substrate_score	16	SR	Male	CTSN	
+AF14	0.0637867171096392	atrial_fibrotic_substrate_score	16	SR	Male	CTSN	
+AF15	-0.66540376420072	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF18	-0.329820814292846	atrial_fibrotic_substrate_score	16	SR	Male	CTSN	
+AF19	0.190830000006927	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF2	-0.207324448955469	atrial_fibrotic_substrate_score	16	SR	Female	CTSN	
+AF20	-0.262100476959107	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF22	-0.301767975629387	atrial_fibrotic_substrate_score	16	SR	Male	CTSN	
+AF23	0.0183022786501296	atrial_fibrotic_substrate_score	16	SR	Male	CTSN	
+AF24	-0.306474985558663	atrial_fibrotic_substrate_score	16	AF	Female	CTSN	
+AF25	-0.0551231373995247	atrial_fibrotic_substrate_score	16	SR	Male	CTSN	
+AF28	0.706683460596738	atrial_fibrotic_substrate_score	16	SR	Male	CTSN	
+AF29	1.1809370750059	atrial_fibrotic_substrate_score	16	AF	Female	CTSN	
+AF3	-0.211871388667845	atrial_fibrotic_substrate_score	16	SR	Male	CTSN	
+AF30	-0.360449597527939	atrial_fibrotic_substrate_score	16	SR	Male	CTSN	
+AF31	0.884703429108946	atrial_fibrotic_substrate_score	16	SR	Female	CTSN	
+AF32	0.35008138788814	atrial_fibrotic_substrate_score	16	AF	Female	CTSN	
+AF33	1.04208211356018	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF34	0.611111325085283	atrial_fibrotic_substrate_score	16	SR	Male	CTSN	
+AF35	-0.632894938304559	atrial_fibrotic_substrate_score	16	AF	Female	CTSN	
+AF36	1.36379630478299	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF37	-1.7400243112425	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF38	0.745632823630935	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF39	0.297584981769308	atrial_fibrotic_substrate_score	16	SR	Female	CTSN	
+AF4	0.298875171126232	atrial_fibrotic_substrate_score	16	SR	Male	CTSN	
+AF40	-0.810659679472533	atrial_fibrotic_substrate_score	16	SR	Female	CTSN	
+AF41	1.59879206517829	atrial_fibrotic_substrate_score	16	AF	Female	CTSN	
+AF42	-1.00716600368036	atrial_fibrotic_substrate_score	16	SR	Female	CTSN	
+AF43	-0.752057891898757	atrial_fibrotic_substrate_score	16	SR	Female	CTSN	
+AF44	-0.259429351908393	atrial_fibrotic_substrate_score	16	SR	Male	CTSN	
+AF45	0.852282796324358	atrial_fibrotic_substrate_score	16	SR	Male	CTSN	
+AF46	1.22017078653154	atrial_fibrotic_substrate_score	16	SR	Female	CTSN	
+AF48	0.869708972332903	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF49	0.261414264639437	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF50	0.0230622768089575	atrial_fibrotic_substrate_score	16	SR	Male	CTSN	
+AF52	-0.209088036184744	atrial_fibrotic_substrate_score	16	SR	Male	CTSN	
+AF53	0.410521041488551	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF54	-0.13970293677497	atrial_fibrotic_substrate_score	16	SR	Female	CTSN	
+AF55	-0.943365628110796	atrial_fibrotic_substrate_score	16	SR	Female	CTSN	
+AF57	0.348725781351227	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF58	1.2231366167585	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF59	-0.139192069470809	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF6	0.281051912116428	atrial_fibrotic_substrate_score	16	AF	Female	CTSN	
+AF60	-1.82493148973119	atrial_fibrotic_substrate_score	16	SR	Female	CTSN	
+AF61	-0.154554151177046	atrial_fibrotic_substrate_score	16	SR	Female	CTSN	
+AF62	-0.547931562822272	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF63	-0.27907149233329	atrial_fibrotic_substrate_score	16	SR	Male	CTSN	
+AF64	0.289829621057222	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF65	-1.40387418542128	atrial_fibrotic_substrate_score	16	SR	Female	CTSN	
+AF67	0.263309206653021	atrial_fibrotic_substrate_score	16	AF	Female	CTSN	
+AF68	-0.433793439710922	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF69	0.527351385130179	atrial_fibrotic_substrate_score	16	SR	Male	CTSN	
+AF70	-0.930208911650383	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF71	-1.46283305153214	atrial_fibrotic_substrate_score	16	AF	Female	CTSN	
+AF75	1.93676599212728	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF80	0.968695570189898	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF82	0.245605492202459	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF83	0.505278715875469	atrial_fibrotic_substrate_score	16	AF	Male	CTSN	
+AF9	-0.19794892514506	atrial_fibrotic_substrate_score	16	AF	Female	CTSN	
+AF10	-1.0903744793407	immune_adipose_border_score	19	SR	Female	CTSN	
+AF11	-0.438667288509684	immune_adipose_border_score	19	SR	Female	CTSN	
+AF12	0.495260442019364	immune_adipose_border_score	19	AF	Female	CTSN	
+AF13	0.0404864159329849	immune_adipose_border_score	19	SR	Male	CTSN	
+AF14	0.410745558411466	immune_adipose_border_score	19	SR	Male	CTSN	
+AF15	-0.662018260793958	immune_adipose_border_score	19	AF	Male	CTSN	
+AF18	-0.460102545175399	immune_adipose_border_score	19	SR	Male	CTSN	
+AF19	-0.168221033328554	immune_adipose_border_score	19	AF	Male	CTSN	
+AF2	-0.654985262133347	immune_adipose_border_score	19	SR	Female	CTSN	
+AF20	-0.26660527075062	immune_adipose_border_score	19	AF	Male	CTSN	
+AF22	-0.708563652072972	immune_adipose_border_score	19	SR	Male	CTSN	
+AF23	-0.49676635064638	immune_adipose_border_score	19	SR	Male	CTSN	
+AF24	-0.400492432239429	immune_adipose_border_score	19	AF	Female	CTSN	
+AF25	-0.245404341880906	immune_adipose_border_score	19	SR	Male	CTSN	
+AF28	-0.151086405390278	immune_adipose_border_score	19	SR	Male	CTSN	
+AF29	1.65650779508338	immune_adipose_border_score	19	AF	Female	CTSN	
+AF3	-0.633235500568873	immune_adipose_border_score	19	SR	Male	CTSN	
+AF30	0.302189902676971	immune_adipose_border_score	19	SR	Male	CTSN	
+AF31	0.263336153683178	immune_adipose_border_score	19	SR	Female	CTSN	
+AF32	0.462139035454963	immune_adipose_border_score	19	AF	Female	CTSN	
+AF33	1.30902991667621	immune_adipose_border_score	19	AF	Male	CTSN	
+AF34	-0.231718225492167	immune_adipose_border_score	19	SR	Male	CTSN	
+AF35	-0.351447076286245	immune_adipose_border_score	19	AF	Female	CTSN	
+AF36	1.01088602072774	immune_adipose_border_score	19	AF	Male	CTSN	
+AF37	-0.885254708071455	immune_adipose_border_score	19	AF	Male	CTSN	
+AF38	0.42927223672696	immune_adipose_border_score	19	AF	Male	CTSN	
+AF39	0.205902771965724	immune_adipose_border_score	19	SR	Female	CTSN	
+AF4	-0.101652702067632	immune_adipose_border_score	19	SR	Male	CTSN	
+AF40	0.156653310830204	immune_adipose_border_score	19	SR	Female	CTSN	
+AF41	1.10597574981788	immune_adipose_border_score	19	AF	Female	CTSN	
+AF42	-0.934778016749415	immune_adipose_border_score	19	SR	Female	CTSN	
+AF43	-0.515988450352406	immune_adipose_border_score	19	SR	Female	CTSN	
+AF44	-0.681053979289568	immune_adipose_border_score	19	SR	Male	CTSN	
+AF45	0.673683002782295	immune_adipose_border_score	19	SR	Male	CTSN	
+AF46	0.143657078247809	immune_adipose_border_score	19	SR	Female	CTSN	
+AF48	-0.227196511097531	immune_adipose_border_score	19	AF	Male	CTSN	
+AF49	-0.149565314801402	immune_adipose_border_score	19	AF	Male	CTSN	
+AF50	-0.46422756625324	immune_adipose_border_score	19	SR	Male	CTSN	
+AF52	0.122756976744941	immune_adipose_border_score	19	SR	Male	CTSN	
+AF53	0.486581009959818	immune_adipose_border_score	19	AF	Male	CTSN	
+AF54	0.305785266720492	immune_adipose_border_score	19	SR	Female	CTSN	
+AF55	-0.243261574714046	immune_adipose_border_score	19	SR	Female	CTSN	
+AF57	0.720163759372225	immune_adipose_border_score	19	AF	Male	CTSN	
+AF58	0.597542465814856	immune_adipose_border_score	19	AF	Male	CTSN	
+AF59	-0.0282965325395444	immune_adipose_border_score	19	AF	Male	CTSN	
+AF6	0.147009281475195	immune_adipose_border_score	19	AF	Female	CTSN	
+AF60	-0.852492710942533	immune_adipose_border_score	19	SR	Female	CTSN	
+AF61	-0.483902625816875	immune_adipose_border_score	19	SR	Female	CTSN	
+AF62	-0.633179353903346	immune_adipose_border_score	19	AF	Male	CTSN	
+AF63	-0.824407623258044	immune_adipose_border_score	19	SR	Male	CTSN	
+AF64	-0.246213094983981	immune_adipose_border_score	19	AF	Male	CTSN	
+AF65	-0.786601597004723	immune_adipose_border_score	19	SR	Female	CTSN	
+AF67	-0.201142946391467	immune_adipose_border_score	19	AF	Female	CTSN	
+AF68	-0.367207108861274	immune_adipose_border_score	19	AF	Male	CTSN	
+AF69	1.85431024067242	immune_adipose_border_score	19	SR	Male	CTSN	
+AF70	-0.556432418320605	immune_adipose_border_score	19	AF	Male	CTSN	
+AF71	-0.775259497846994	immune_adipose_border_score	19	AF	Female	CTSN	
+AF75	3.80834287571965	immune_adipose_border_score	19	AF	Male	CTSN	
+AF80	-0.12826369559592	immune_adipose_border_score	19	AF	Male	CTSN	
+AF82	-0.152155688686745	immune_adipose_border_score	19	AF	Male	CTSN	
+AF83	0.540930079590023	immune_adipose_border_score	19	AF	Male	CTSN	
+AF9	-0.0509255049484937	immune_adipose_border_score	19	AF	Female	CTSN	
+AF10	-0.351668297519567	atrial_electrical_remodeling_score	18	SR	Female	CTSN	
+AF11	-0.0930727356216587	atrial_electrical_remodeling_score	18	SR	Female	CTSN	
+AF12	-0.0605814806032298	atrial_electrical_remodeling_score	18	AF	Female	CTSN	
+AF13	-0.00254996524061856	atrial_electrical_remodeling_score	18	SR	Male	CTSN	
+AF14	-0.331082245817504	atrial_electrical_remodeling_score	18	SR	Male	CTSN	
+AF15	-0.170790905095761	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF18	0.292574663984766	atrial_electrical_remodeling_score	18	SR	Male	CTSN	
+AF19	-0.0778085973258616	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF2	0.241941078264976	atrial_electrical_remodeling_score	18	SR	Female	CTSN	
+AF20	0.511336643295208	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF22	0.0287608524233835	atrial_electrical_remodeling_score	18	SR	Male	CTSN	
+AF23	0.193872366084444	atrial_electrical_remodeling_score	18	SR	Male	CTSN	
+AF24	0.114640694485523	atrial_electrical_remodeling_score	18	AF	Female	CTSN	
+AF25	0.1116449816125	atrial_electrical_remodeling_score	18	SR	Male	CTSN	
+AF28	-0.0171316024969566	atrial_electrical_remodeling_score	18	SR	Male	CTSN	
+AF29	-0.211779753247795	atrial_electrical_remodeling_score	18	AF	Female	CTSN	
+AF3	-0.0794137224326751	atrial_electrical_remodeling_score	18	SR	Male	CTSN	
+AF30	0.190498556084771	atrial_electrical_remodeling_score	18	SR	Male	CTSN	
+AF31	0.1685848125545	atrial_electrical_remodeling_score	18	SR	Female	CTSN	
+AF32	0.12348893813475	atrial_electrical_remodeling_score	18	AF	Female	CTSN	
+AF33	-0.554728638513796	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF34	0.269374584130899	atrial_electrical_remodeling_score	18	SR	Male	CTSN	
+AF35	0.228842682232967	atrial_electrical_remodeling_score	18	AF	Female	CTSN	
+AF36	-0.551670419203732	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF37	0.404253717449023	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF38	0.133443428861525	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF39	0.0464663524590071	atrial_electrical_remodeling_score	18	SR	Female	CTSN	
+AF4	0.476960642611968	atrial_electrical_remodeling_score	18	SR	Male	CTSN	
+AF40	-0.372695506166709	atrial_electrical_remodeling_score	18	SR	Female	CTSN	
+AF41	-0.300436953098801	atrial_electrical_remodeling_score	18	AF	Female	CTSN	
+AF42	0.515843189305892	atrial_electrical_remodeling_score	18	SR	Female	CTSN	
+AF43	0.603938288964382	atrial_electrical_remodeling_score	18	SR	Female	CTSN	
+AF44	-0.127893069226589	atrial_electrical_remodeling_score	18	SR	Male	CTSN	
+AF45	0.360614471474549	atrial_electrical_remodeling_score	18	SR	Male	CTSN	
+AF46	0.226492679475169	atrial_electrical_remodeling_score	18	SR	Female	CTSN	
+AF48	0.204467930463585	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF49	-0.126704153773214	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF50	0.730859106420956	atrial_electrical_remodeling_score	18	SR	Male	CTSN	
+AF52	0.160713953787281	atrial_electrical_remodeling_score	18	SR	Male	CTSN	
+AF53	-0.129719915976918	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF54	0.268648638763223	atrial_electrical_remodeling_score	18	SR	Female	CTSN	
+AF55	-0.106856707120667	atrial_electrical_remodeling_score	18	SR	Female	CTSN	
+AF57	-0.19337866979475	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF58	-0.504534502453167	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF59	-0.0323710992633698	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF6	0.260615031226915	atrial_electrical_remodeling_score	18	AF	Female	CTSN	
+AF60	0.238583585153389	atrial_electrical_remodeling_score	18	SR	Female	CTSN	
+AF61	0.112658272804186	atrial_electrical_remodeling_score	18	SR	Female	CTSN	
+AF62	0.301483324921671	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF63	-0.668098430863363	atrial_electrical_remodeling_score	18	SR	Male	CTSN	
+AF64	0.184734040231418	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF65	1.00645481698097	atrial_electrical_remodeling_score	18	SR	Female	CTSN	
+AF67	0.088924982806098	atrial_electrical_remodeling_score	18	AF	Female	CTSN	
+AF68	0.0507774121997322	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF69	-2.1508060980639	atrial_electrical_remodeling_score	18	SR	Male	CTSN	
+AF70	-0.603571869787535	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF71	0.0492792405994323	atrial_electrical_remodeling_score	18	AF	Female	CTSN	
+AF75	-0.7309788204001	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF80	-0.0961889284477798	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF82	0.0620766411937276	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF83	-0.1182106971987	atrial_electrical_remodeling_score	18	AF	Male	CTSN	
+AF9	-0.19912681668805	atrial_electrical_remodeling_score	18	AF	Female	CTSN	
+Sample0	0.85084817051533	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	African ancestry
+Sample36	-0.17406839063843	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	African ancestry
+Sample44	1.12272081681947	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	African ancestry
+Sample49	0.302182885006634	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	African ancestry
+Sample91	0.243614315034907	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	African ancestry
+Sample100	-0.282028885610936	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	African ancestry
+Sample105	-0.00898364140347793	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	African ancestry
+Sample118	1.00532940341335	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	African ancestry
+Sample124	-0.737372376334356	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	African ancestry
+Sample127	0.636881201371529	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	African ancestry
+Sample139	0.286113950288254	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	African ancestry
+Sample143	-1.08580759783196	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	African ancestry
+Sample156	1.0360853811976	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	African ancestry
+Sample176	1.47648316973057	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	African ancestry
+Sample181	0.600289500938693	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	African ancestry
+Sample196	0.268407815180223	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	African ancestry
+Sample201	-0.556703628904009	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	African ancestry
+Sample215	0.147657007424706	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	African ancestry
+Sample237	0.66635445185874	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	African ancestry
+Sample248	0.376147445879889	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	African ancestry
+Sample258	0.776262215547032	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	African ancestry
+Sample1	-0.420928896123177	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample2	1.08450309639071	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample3	-0.810302458868063	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample5	0.474402470890651	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample7	-0.481824460427075	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample9	0.0341694963963607	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample11	0.153271227808464	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	European ancestry
+Sample12	-0.189882511604482	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample13	-0.0990881507574879	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample14	0.0803697306883388	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample16	0.0388506849879738	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample17	-0.0630944729908949	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample19	-0.843876928493029	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample20	-0.338221489052262	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample21	-0.616022557626731	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample22	-1.40224098603205	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample27	-0.364772326796944	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample29	-0.183084034647336	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample32	0.794984155089774	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample35	0.695466860787449	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample37	-2.02307212723507	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample38	0.42012708946721	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample41	0.48194815733739	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	European ancestry
+Sample43	0.966315691948797	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample46	0.443964990741438	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample47	-0.44914045046297	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample48	1.40486389803049	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample50	-0.784638510789319	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample52	-0.553902788438929	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample54	0.109419571349139	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample55	0.221227461945018	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample56	-0.106880361701319	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample57	0.92018313920673	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample58	-0.387922421668826	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample60	0.833482457915432	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample61	0.640813038974467	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample62	-0.014162147845798	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample63	-0.752011168879479	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample64	0.14012092375548	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample66	0.804405555733927	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample67	-0.172790935727128	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample68	0.248343322983902	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample69	0.196139426745625	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample70	0.66172408114833	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	European ancestry
+Sample71	-0.0774345415084402	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample72	-0.496313374223327	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	European ancestry
+Sample73	-0.63457761165354	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample75	-0.298195426699362	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample77	-0.58799701451944	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample82	-1.21145181666921	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample83	0.566930839727657	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample84	-0.0880133239284418	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample89	-1.32820143797694	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample90	0.439706717636278	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample92	-0.49433734955624	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample93	0.977694635565161	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	European ancestry
+Sample96	-0.87809447550198	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample98	1.03413378733411	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample99	-0.275094076877372	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample103	-0.669040516177842	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample107	-0.0124535253800756	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample108	-2.05521175922969	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample110	0.733299419425471	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample111	0.221736310278573	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample112	-0.780199640603914	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample113	-0.364296725413523	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample114	-0.229808416385468	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample115	0.993045193564744	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample119	0.102383919370261	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample120	0.532759844708663	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample121	-0.0924900288281303	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample125	-0.995861868319839	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample128	0.00964324549256694	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample130	0.212783012116303	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample131	-0.367963803374038	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	European ancestry
+Sample132	0.530839537655976	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample133	1.0409089474673	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	European ancestry
+Sample134	-0.709648036023387	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample135	-0.263528112619319	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample136	-0.734416323457707	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	European ancestry
+Sample137	-0.656062054608789	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample138	1.15127584537719	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample141	1.34264176053469	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample142	-0.120423796800555	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample144	-0.0973934991481666	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample154	0.639874179830971	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample157	0.298700347847625	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample158	0.605924669531808	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample159	-0.0345871795419344	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample161	-0.0613289436518458	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample164	-1.19941263734919	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample167	0.838607551576439	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	European ancestry
+Sample169	0.22009716216474	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample179	-2.33532035639395	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample180	-0.545755271004355	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample182	-2.32937679063704	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample184	-0.0137350497506998	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample185	0.348267635790248	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample186	-0.838272047105023	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample188	0.461349503234812	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample189	-0.760517911554126	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample190	-0.0564142088355475	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	European ancestry
+Sample191	0.247155928249287	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample193	-0.150148093288074	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample195	-0.185463698876301	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample197	0.435216252081879	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	European ancestry
+Sample200	-0.117386899774179	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample204	-0.893947822822572	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample205	0.229075349081356	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample206	-0.168213217269647	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample209	0.895877886825336	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample211	0.805027387661588	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample212	-0.267788309189573	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample213	0.246857232259742	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample217	-0.569550335607104	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample218	-0.245040564928055	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample220	0.515965209319203	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample221	-0.018359421717583	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample224	0.560302990770788	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	European ancestry
+Sample227	0.765504379858125	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample229	-1.24534822105395	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample230	0.113137622959589	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample232	0.617225335296753	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample233	0.0712306688736717	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample234	-3.59323621788354	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample235	0.524129375809373	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	European ancestry
+Sample236	0.114928663502825	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample238	0.141338047960153	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample239	-0.505192737495909	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample241	0.606794424118027	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample243	0.177345621844467	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample244	-0.0420366607087151	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample245	0.477404313949374	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample247	-0.226930814045575	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample253	0.161563037172472	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample254	0.22875430468807	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample255	0.834594062260167	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	European ancestry
+Sample256	1.00822632338171	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample257	-1.14134383485968	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample259	0.653389911715999	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample260	0.39965563747205	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample261	0.780021623702576	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample262	-1.27956845265978	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample264	-0.341191293757886	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample266	-0.451829929623035	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	European ancestry
+Sample267	0.553636756012979	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample268	0.743661513689054	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample270	-0.0815761048302984	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample272	0.179285675269049	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample275	0.163419565894543	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample277	0.105268045948646	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample278	-1.65064673580057	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample279	0.174495793462105	atrial_fibrotic_substrate_score	16	SR	Male	GSE69890	European ancestry
+Sample280	0.181958090456434	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample282	-0.261105765279038	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample283	0.919576194845495	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample284	0.468992357628802	atrial_fibrotic_substrate_score	16	AF	Female	GSE69890	European ancestry
+Sample286	0.245986173506705	atrial_fibrotic_substrate_score	16	AF	Male	GSE69890	European ancestry
+Sample287	-0.262121294618733	atrial_fibrotic_substrate_score	16	SR	Female	GSE69890	European ancestry
+Sample0	0.361174642245509	immune_adipose_border_score	18	AF	Female	GSE69890	African ancestry
+Sample36	-0.200167736514881	immune_adipose_border_score	18	SR	Male	GSE69890	African ancestry
+Sample44	0.135516270079762	immune_adipose_border_score	18	AF	Female	GSE69890	African ancestry
+Sample49	-0.0419267275979651	immune_adipose_border_score	18	AF	Male	GSE69890	African ancestry
+Sample91	0.112325839229992	immune_adipose_border_score	18	AF	Male	GSE69890	African ancestry
+Sample100	1.23869469093768	immune_adipose_border_score	18	AF	Male	GSE69890	African ancestry
+Sample105	0.174172659127716	immune_adipose_border_score	18	SR	Female	GSE69890	African ancestry
+Sample118	0.844743705874965	immune_adipose_border_score	18	AF	Male	GSE69890	African ancestry
+Sample124	-0.323628845269495	immune_adipose_border_score	18	SR	Male	GSE69890	African ancestry
+Sample127	-0.366219030426562	immune_adipose_border_score	18	SR	Male	GSE69890	African ancestry
+Sample139	1.38605689969498	immune_adipose_border_score	18	AF	Male	GSE69890	African ancestry
+Sample143	-0.524431064183617	immune_adipose_border_score	18	AF	Female	GSE69890	African ancestry
+Sample156	0.580852531638946	immune_adipose_border_score	18	SR	Male	GSE69890	African ancestry
+Sample176	1.36275871275236	immune_adipose_border_score	18	AF	Male	GSE69890	African ancestry
+Sample181	0.310516250873906	immune_adipose_border_score	18	AF	Male	GSE69890	African ancestry
+Sample196	-0.0413502650538854	immune_adipose_border_score	18	AF	Female	GSE69890	African ancestry
+Sample201	-0.551330658766291	immune_adipose_border_score	18	SR	Male	GSE69890	African ancestry
+Sample215	0.38967323411491	immune_adipose_border_score	18	SR	Male	GSE69890	African ancestry
+Sample237	0.139900657961792	immune_adipose_border_score	18	SR	Female	GSE69890	African ancestry
+Sample248	0.0837949348217604	immune_adipose_border_score	18	SR	Female	GSE69890	African ancestry
+Sample258	1.10093612641564	immune_adipose_border_score	18	AF	Male	GSE69890	African ancestry
+Sample1	0.0635808592076087	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample2	0.0745548580742646	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample3	-0.136769375666399	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample5	-0.0724437552217388	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample7	-0.598431420215976	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample9	0.471178001115541	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample11	-0.473355408578915	immune_adipose_border_score	18	SR	Male	GSE69890	European ancestry
+Sample12	-0.114923135698214	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample13	0.345739645026708	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample14	0.232952036853266	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample16	-0.575899552062539	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample17	-0.0185064143444648	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample19	-0.681162248826094	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample20	-0.583266733000362	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample21	-0.294313093166098	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample22	-1.03991053286436	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample27	-0.366862439917979	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample29	0.00425415100676429	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample32	0.421180956103192	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample35	0.0564486977654888	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample37	-1.13165006057261	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample38	1.04674111404399	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample41	-0.565208702814034	immune_adipose_border_score	18	SR	Male	GSE69890	European ancestry
+Sample43	2.6004506521236	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample46	0.457551567038743	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample47	0.0688429153680454	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample48	2.91044496641562	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample50	-0.50467323114353	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample52	-0.560377921044574	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample54	0.0317722577182753	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample55	0.142331795661999	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample56	0.111511749039717	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample57	0.709495442082125	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample58	0.092574788173557	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample60	0.219856500001476	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample61	0.709534383619435	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample62	-0.101916114528154	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample63	-0.512241221668398	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample64	0.685446181992985	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample66	0.669170119944666	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample67	0.266052235965563	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample68	-0.0374812507117072	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample69	0.0633175615077917	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample70	0.889148431070354	immune_adipose_border_score	18	SR	Male	GSE69890	European ancestry
+Sample71	0.0501403046824592	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample72	-0.414591233554013	immune_adipose_border_score	18	SR	Male	GSE69890	European ancestry
+Sample73	-0.838464108832248	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample75	-0.287585525020968	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample77	-0.721132415329398	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample82	-0.297147509000076	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample83	0.0521088936903136	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample84	0.300864496155467	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample89	-0.44109028750747	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample90	0.479888652805106	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample92	-0.523986112643119	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample93	0.506132397626143	immune_adipose_border_score	18	SR	Male	GSE69890	European ancestry
+Sample96	-0.676744652477521	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample98	0.385605847048693	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample99	-0.544175970298587	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample103	-0.314456308184472	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample107	0.0313189009106918	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample108	-0.738496967261149	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample110	0.266547560449553	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample111	-0.514681766704685	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample112	-0.277989294250667	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample113	-0.555588175809972	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample114	-0.715395773867075	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample115	0.504231387093121	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample119	0.333379337532995	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample120	0.623074527562103	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample121	-0.084365263153821	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample125	-0.381090910353539	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample128	-0.196957927969979	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample130	0.0656526602665606	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample131	-0.267414483504461	immune_adipose_border_score	18	SR	Male	GSE69890	European ancestry
+Sample132	0.095052553020563	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample133	0.58072696904832	immune_adipose_border_score	18	SR	Male	GSE69890	European ancestry
+Sample134	-0.781508110948164	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample135	-0.36633848824822	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample136	-1.06036123849208	immune_adipose_border_score	18	SR	Male	GSE69890	European ancestry
+Sample137	-0.423173049300885	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample138	0.595600709192049	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample141	0.519458875700869	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample142	-0.686865939828297	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample144	-0.614186353118056	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample154	0.173558052721812	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample157	0.276303319359423	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample158	0.91826046704964	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample159	-0.340435711934209	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample161	-0.0506420709939954	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample164	-0.989775515732234	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample167	0.258114752137483	immune_adipose_border_score	18	SR	Male	GSE69890	European ancestry
+Sample169	-0.83750020435859	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample179	-1.30480482406303	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample180	-0.226646097915274	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample182	0.0204329816426786	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample184	-0.28499200253379	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample185	0.171099389791275	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample186	-0.429307690661293	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample188	1.12020789788205	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample189	-0.435382495251354	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample190	-0.373559947408426	immune_adipose_border_score	18	SR	Male	GSE69890	European ancestry
+Sample191	-0.146826185950762	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample193	-0.190923868931358	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample195	-0.310705550071381	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample197	-0.0744282210977426	immune_adipose_border_score	18	SR	Male	GSE69890	European ancestry
+Sample200	0.183005603457587	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample204	-0.807481789706366	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample205	-0.368723898675309	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample206	0.0543061062288846	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample209	0.347737433464425	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample211	0.685693003839065	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample212	-0.604697922016914	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample213	-0.324883239085039	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample217	-0.414668419074049	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample218	0.26244631705586	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample220	0.0423932823401534	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample221	0.328017508417635	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample224	-0.470153175451123	immune_adipose_border_score	18	SR	Male	GSE69890	European ancestry
+Sample227	0.375150906146087	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample229	-0.87953561702576	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample230	1.22726027710003	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample232	0.20125728211544	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample233	-0.3396540400533	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample234	-1.72237153879551	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample235	-0.250801048652131	immune_adipose_border_score	18	SR	Male	GSE69890	European ancestry
+Sample236	-0.481304909362494	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample238	0.55396660481713	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample239	-0.830750894589472	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample241	1.14376512729619	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample243	1.0994078307052	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample244	-0.407464420482236	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample245	-0.35293723036754	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample247	-0.880830898729987	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample253	0.451502824968198	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample254	0.223463982976405	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample255	0.323660120037154	immune_adipose_border_score	18	SR	Male	GSE69890	European ancestry
+Sample256	1.45773798382185	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample257	-0.854318995772313	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample259	-0.341842843370081	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample260	0.154740337915655	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample261	0.250973034070059	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample262	-0.726987275359063	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample264	-0.527345260433534	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample266	-0.465039350925196	immune_adipose_border_score	18	SR	Male	GSE69890	European ancestry
+Sample267	0.265841057269485	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample268	0.484323031643697	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample270	0.33726217807335	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample272	-0.0579341176002067	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample275	0.440263289583274	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample277	0.267321865612322	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample278	-0.356964920583331	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample279	0.653816650413897	immune_adipose_border_score	18	SR	Male	GSE69890	European ancestry
+Sample280	0.330441785358804	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample282	-0.256913531678555	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample283	0.370720605273746	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample284	0.131492745667353	immune_adipose_border_score	18	AF	Female	GSE69890	European ancestry
+Sample286	-0.138113221747219	immune_adipose_border_score	18	AF	Male	GSE69890	European ancestry
+Sample287	-0.541094979770923	immune_adipose_border_score	18	SR	Female	GSE69890	European ancestry
+Sample0	0.0220204924026041	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	African ancestry
+Sample36	0.0172591511912571	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	African ancestry
+Sample44	-0.386804638460495	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	African ancestry
+Sample49	0.127797463062059	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	African ancestry
+Sample91	0.333435329180278	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	African ancestry
+Sample100	0.0202680794473264	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	African ancestry
+Sample105	0.252730620359848	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	African ancestry
+Sample118	0.32561802871974	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	African ancestry
+Sample124	0.337578580749545	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	African ancestry
+Sample127	-0.0245159588417149	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	African ancestry
+Sample139	0.184162838662521	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	African ancestry
+Sample143	0.242454124524866	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	African ancestry
+Sample156	0.316631810741885	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	African ancestry
+Sample176	-0.191432349052255	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	African ancestry
+Sample181	0.00579010289507779	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	African ancestry
+Sample196	0.541554447939124	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	African ancestry
+Sample201	0.525117506039446	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	African ancestry
+Sample215	0.320880487926742	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	African ancestry
+Sample237	0.246584728724478	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	African ancestry
+Sample248	-0.516351842863624	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	African ancestry
+Sample258	-0.590679392738852	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	African ancestry
+Sample1	0.188926884820626	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample2	-0.339965566334112	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample3	-0.00474186130190775	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample5	0.136586480968753	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample7	-0.133040702782068	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample9	0.351466790696625	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample11	0.0775075927318013	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	European ancestry
+Sample12	-0.0436729803924749	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample13	-0.0666139589119337	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample14	-0.2949239769183	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample16	0.538432956689131	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample17	0.223799857377462	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample19	0.115703014667879	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample20	-0.354913806810261	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample21	-0.181159774917991	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample22	-0.935275838975997	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample27	0.0129585611938774	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample29	0.215715825307906	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample32	0.219097412105043	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample35	0.279985492088101	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample37	0.169698659882531	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample38	-0.443442521673061	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample41	-0.0567574806860981	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	European ancestry
+Sample43	-0.616382746282556	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample46	-0.290030985196284	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample47	-0.0616828545037825	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample48	-0.52060586050756	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample50	0.226866728732778	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample52	0.17244969682447	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample54	0.210167337181623	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample55	0.00813594176491979	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample56	-0.120344029191933	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample57	-0.248133309326879	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample58	0.0922852632087819	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample60	-0.359423142296416	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample61	0.0650252436899417	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample62	0.183167530925589	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample63	0.0255458974591219	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample64	-0.0219077744433931	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample66	-1.1094068381886	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample67	0.185727214379225	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample68	-0.072932987341503	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample69	-0.0222793078116301	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample70	-0.656177884425777	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	European ancestry
+Sample71	0.0440597682779394	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample72	0.224539529451153	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	European ancestry
+Sample73	0.37200401000629	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample75	0.266916231623322	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample77	0.195548403711473	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample82	0.335588853450843	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample83	-0.0778582204382477	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample84	-0.138144760439812	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample89	0.190007907946274	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample90	0.119810793348097	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample92	-0.197878184382646	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample93	-0.0201149340454991	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	European ancestry
+Sample96	0.305422484823258	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample98	-0.279419338970413	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample99	0.0699672779674881	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample103	0.218229802300082	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample107	0.0855803049226125	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample108	-0.175569442459311	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample110	-0.207869100529659	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample111	0.573545134165946	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample112	-0.0857119947356633	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample113	0.337592182816766	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample114	-0.00701412156875425	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample115	-0.0405344730026006	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample119	-0.284720002777734	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample120	0.0153329497969648	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample121	0.327757875026186	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample125	-0.232409256648088	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample128	-0.00423691083053258	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample130	0.403561420783703	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample131	0.756480465787626	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	European ancestry
+Sample132	0.304843383645661	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample133	-0.0986880109578258	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	European ancestry
+Sample134	-0.210766210586399	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample135	-0.0315363753183274	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample136	0.371707701805183	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	European ancestry
+Sample137	-0.158452405378491	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample138	0.154991800431298	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample141	0.155996128433391	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample142	0.719062961045092	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample144	-0.0520363802754067	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample154	-0.233055387680908	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample157	-0.0510777650521639	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample158	-0.123580107843733	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample159	0.31509038627391	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample161	-0.239625267622241	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample164	-0.328298646500276	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample167	-0.0508442227701257	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	European ancestry
+Sample169	0.134948265773285	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample179	0.359810960722094	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample180	-0.501625768425353	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample182	0.337896017134672	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample184	0.179169101823708	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample185	-0.0887240462580935	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample186	-0.116890910274255	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample188	-0.587356102793736	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample189	-0.0719615109700634	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample190	0.219241311763794	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	European ancestry
+Sample191	0.21057420302868	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample193	0.255312717567096	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample195	0.0540131368603737	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample197	0.190982591543789	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	European ancestry
+Sample200	-0.134767470889944	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample204	0.384171109305576	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample205	0.327188421704726	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample206	0.0971081822406449	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample209	-0.449757107410815	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample211	-0.226723034454176	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample212	0.271691898860718	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample213	0.05446354064639	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample217	-0.478232014284068	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample218	0.232512261721735	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample220	-0.337993264267947	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample221	0.0484088135655368	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample224	-0.936282581068342	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	European ancestry
+Sample227	0.147172321682282	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample229	0.342546841679718	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample230	-1.49841967254902	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample232	0.0830475907708837	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample233	0.342872340005632	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample234	-0.64607026221926	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample235	0.129631310570926	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	European ancestry
+Sample236	0.496980785298828	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample238	-0.935611190157112	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample239	0.272174476305418	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample241	-1.06157598148932	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample243	-0.171750260047163	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample244	0.0263059876578839	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample245	0.0671596767240409	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample247	0.164816864690067	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample253	-0.421647979041247	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample254	0.161616671477434	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample255	-0.00653496165590966	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	European ancestry
+Sample256	-0.0241638395200172	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample257	0.551411827744931	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample259	0.137902097974837	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample260	0.159455301986813	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample261	0.152120747526136	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample262	0.789376804520692	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample264	0.565329047553888	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample266	-0.0898977901017217	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	European ancestry
+Sample267	-0.119552926588328	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample268	0.0379590846393716	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample270	-0.015129120601492	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample272	-0.118302797887105	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample275	-0.242435500710448	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample277	-0.735662451277735	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+Sample278	-1.68406558593416	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample279	0.209361122665897	atrial_electrical_remodeling_score	17	SR	Male	GSE69890	European ancestry
+Sample280	0.117028928963181	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample282	0.0367902427147696	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample283	0.26564684731856	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample284	0.29051564840471	atrial_electrical_remodeling_score	17	AF	Female	GSE69890	European ancestry
+Sample286	0.234934024055129	atrial_electrical_remodeling_score	17	AF	Male	GSE69890	European ancestry
+Sample287	0.171754962571103	atrial_electrical_remodeling_score	17	SR	Female	GSE69890	European ancestry
+AGZ	0.42062299680886	atrial_fibrotic_substrate_score	15	SR		GSE135445_EAT	
+BYP	0.0222684531530208	atrial_fibrotic_substrate_score	15	SR		GSE135445_EAT	
+LJ	1.11876071293662	atrial_fibrotic_substrate_score	15	SR		GSE135445_EAT	
+LSQ	-0.366150210453134	atrial_fibrotic_substrate_score	15	AF		GSE135445_EAT	
+QP	-0.0951280792149766	atrial_fibrotic_substrate_score	15	AF		GSE135445_EAT	
+SHY	-0.565245931269549	atrial_fibrotic_substrate_score	15	AF		GSE135445_EAT	
+SSF	-0.248954802151212	atrial_fibrotic_substrate_score	15	SR		GSE135445_EAT	
+SYL	-0.0493012681283996	atrial_fibrotic_substrate_score	15	SR		GSE135445_EAT	
+THY	-0.207800776595326	atrial_fibrotic_substrate_score	15	AF		GSE135445_EAT	
+XJQ	0.00443158718455576	atrial_fibrotic_substrate_score	15	SR		GSE135445_EAT	
+XXX	-0.334639787901404	atrial_fibrotic_substrate_score	15	AF		GSE135445_EAT	
+ZYQ	0.301137105630941	atrial_fibrotic_substrate_score	15	AF		GSE135445_EAT	
+AGZ	-0.234255282016212	immune_adipose_border_score	17	SR		GSE135445_EAT	
+BYP	-0.44453745799534	immune_adipose_border_score	17	SR		GSE135445_EAT	
+LJ	0.414313845814949	immune_adipose_border_score	17	SR		GSE135445_EAT	
+LSQ	-0.2039133750067	immune_adipose_border_score	17	AF		GSE135445_EAT	
+QP	0.641465801938789	immune_adipose_border_score	17	AF		GSE135445_EAT	
+SHY	-0.44189423893035	immune_adipose_border_score	17	AF		GSE135445_EAT	
+SSF	0.947617763239892	immune_adipose_border_score	17	SR		GSE135445_EAT	
+SYL	0.758353129135543	immune_adipose_border_score	17	SR		GSE135445_EAT	
+THY	-0.895680015515769	immune_adipose_border_score	17	AF		GSE135445_EAT	
+XJQ	-0.325536536626347	immune_adipose_border_score	17	SR		GSE135445_EAT	
+XXX	-0.38209313522957	immune_adipose_border_score	17	AF		GSE135445_EAT	
+ZYQ	0.166159501191114	immune_adipose_border_score	17	AF		GSE135445_EAT	
+AGZ	-0.245178877956315	atrial_electrical_remodeling_score	10	SR		GSE135445_EAT	
+BYP	-0.192872604511921	atrial_electrical_remodeling_score	10	SR		GSE135445_EAT	
+LJ	0.278290256739077	atrial_electrical_remodeling_score	10	SR		GSE135445_EAT	
+LSQ	0.0959129160611823	atrial_electrical_remodeling_score	10	AF		GSE135445_EAT	
+QP	0.607929763744734	atrial_electrical_remodeling_score	10	AF		GSE135445_EAT	
+SHY	0.0509959452377217	atrial_electrical_remodeling_score	10	AF		GSE135445_EAT	
+SSF	-0.319576398156372	atrial_electrical_remodeling_score	10	SR		GSE135445_EAT	
+SYL	0.399153618137942	atrial_electrical_remodeling_score	10	SR		GSE135445_EAT	
+THY	-0.28569641523139	atrial_electrical_remodeling_score	10	AF		GSE135445_EAT	
+XJQ	-0.228847090729704	atrial_electrical_remodeling_score	10	SR		GSE135445_EAT	
+XXX	-0.216828516478231	atrial_electrical_remodeling_score	10	AF		GSE135445_EAT	
+ZYQ	0.0567174031432733	atrial_electrical_remodeling_score	10	AF		GSE135445_EAT	

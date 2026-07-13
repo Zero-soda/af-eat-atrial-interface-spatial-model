@@ -419,7 +419,7 @@ This upgrade adds three specificity controls to the public-data AF spatial model
 
 ## Communications Biology Positioning
 
-These controls strengthen the claim that the AF EAT border-enrichment signal is not reproduced by arbitrary gene sets or random spatial relabelling. By contrast, the AF-over-SR enhancement estimate remains exploratory because it does not exceed the random-control background. Because the cohort remains small, all empirical exceedance values should be framed as control analyses rather than definitive inferential p values.
+These controls provide supportive, non-confirmatory evidence that the AF EAT border-enrichment signal is not readily reproduced by arbitrary gene sets or random spatial relabelling. By contrast, the AF-over-SR enhancement estimate remains exploratory because it does not exceed the random-control background. Because the cohort remains small, all empirical exceedance values should be framed as robustness diagnostics rather than definitive inferential p values.
 
 ## New Files
 

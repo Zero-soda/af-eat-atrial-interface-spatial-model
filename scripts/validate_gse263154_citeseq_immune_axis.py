@@ -447,7 +447,7 @@ def add_panel_label(ax: plt.Axes, label: str) -> None:
 def draw_design_panel(ax: plt.Axes, sample_summary: pd.DataFrame) -> None:
     ax.axis("off")
     add_panel_label(ax, "a")
-    ax.text(0.0, 0.98, "External CITE-seq validation", fontsize=9, fontweight="bold", va="top")
+    ax.text(0.0, 0.98, "Orthogonal CITE-seq support", fontsize=9, fontweight="bold", va="top")
     ax.text(
         0.0,
         0.84,
@@ -615,11 +615,11 @@ def write_report(
     skipped: list[str],
 ) -> None:
     lines = [
-        "# GSE263154 CITE-seq immune-axis validation",
+        "# GSE263154 CITE-seq immune-axis support",
         "",
         "## Purpose",
         "",
-        "This analysis adds an orthogonal CITE-seq validation layer to the AF spatial model. GSE263154 is used to test whether the immune-adipose border genes and matching protein markers are detectable in paired human EAT and right atrial appendage CD45+ immune cells. It is not treated as an AF-vs-SR validation cohort.",
+        "This analysis adds an orthogonal CITE-seq support layer to the AF spatial model. GSE263154 is used to test whether the immune-adipose border genes and matching protein markers are detectable in paired human EAT and right atrial appendage CD45+ immune cells. It is not treated as an AF-vs-SR validation cohort.",
         "",
         "## Processed samples",
         "",
@@ -694,13 +694,13 @@ def update_blueprint(delta_summary: pd.DataFrame) -> None:
     if not path.exists():
         return
     text = path.read_text()
-    marker = "## CITE-seq immune-axis validation upgrade"
+    marker = "## CITE-seq immune-axis support upgrade"
     if marker in text:
         text = text.split(marker)[0].rstrip() + "\n\n"
     lines = [
         marker,
         "",
-        "GSE263154 is added as an orthogonal public CITE-seq validation layer for the immune component of the EAT-atrial interface. The dataset should be framed as paired human EAT/RAA CD45+ immune-cell RNA plus ADT support for assay transferability, not as an AF-vs-SR clinical validation cohort.",
+        "GSE263154 is added as an orthogonal public CITE-seq support layer for the immune component of the EAT-atrial interface. The dataset should be framed as paired human EAT/RAA CD45+ immune-cell RNA plus ADT support for assay transferability, not as an AF-vs-SR clinical validation cohort.",
         "",
     ]
     if not delta_summary.empty:
@@ -709,7 +709,7 @@ def update_blueprint(delta_summary: pd.DataFrame) -> None:
         lines.append("")
     lines.extend(
         [
-            "Recommended manuscript use: place this as an Extended Data or late main-result validation figure after the GSE261363 spatial robustness analysis. The wording should emphasize conserved measurable immune-border architecture and avoid overclaiming AF-specific immune causality.",
+            "Recommended manuscript use: place this as an Extended Data or late main-result support figure after the GSE261363 spatial robustness analysis. The wording should emphasize conserved measurable immune-border architecture and avoid overclaiming AF-specific immune causality.",
             "",
         ]
     )
