@@ -69,5 +69,5 @@ Three equal-weight compartment-associated modules were frozen from single-nucleu
 - Code repository: https://github.com/Zero-soda/af-eat-atrial-interface-spatial-model
 - Release: v0.3.0
 - Stable Zenodo project DOI: https://doi.org/10.5281/zenodo.21185969
-- Exact v0.3.0 DOI: to be recorded after Zenodo completes the GitHub release archive
+- Exact v0.3.0 DOI: https://doi.org/10.5281/zenodo.21592309
 - Research Square preprint: confirm public status and enter its DOI only if one has been assigned.
