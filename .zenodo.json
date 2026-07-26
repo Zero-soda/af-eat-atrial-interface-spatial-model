@@ -1,7 +1,7 @@
 {
-  "title": "Cross-atlas spatial transfer separates anatomical substrate from atrial fibrillation association",
+  "title": "Cross-atlas transfer identifies reproducible atrial compartment-associated transcriptomic modules but heterogeneous associations with atrial fibrillation",
   "upload_type": "software",
-  "description": "Code, processed source data, supplementary tables, manuscript files and Python-generated figures supporting a cross-atlas analysis of human atrial spatial biology. Three frozen transcriptomic axes are derived from GSE238242 single-nucleus data, anatomically validated in independent E-MTAB-12975 and GSE218539 Visium atlases, and then transferred without refitting to the four-patient GSE261363 atrial fibrillation GeoMx cohort. GSE263154 and independent bulk cohorts provide orthogonal context and boundary tests. The release distinguishes reproducible anatomical portability from disease association and reports nonconfirmatory results explicitly. No new participant recruitment, specimen collection or identifiable clinical-record access was performed.",
+  "description": "Code, processed source data, supplementary tables, manuscript files and Python-generated figures supporting a leakage-resistant cross-atlas analysis of human atrial spatial biology. Three frozen compartment-associated transcriptomic modules are derived from GSE238242 single-nucleus data, anatomically validated in independent E-MTAB-12975 and GSE218539 Visium atlases, and transferred without refitting to the four-patient GSE261363 atrial fibrillation GeoMx cohort. Version 0.3.0 adds UCell-style rank scoring, leave-one-derivation-donor-out module reselection, formal spatial nulls, donor-cluster bootstrap analyses, common-gene rescoring and multifeature random-module controls. GSE263154 and external bulk cohorts provide orthogonal context and boundary tests. The release distinguishes reproducible anatomical portability from heterogeneous disease association and reports nonconfirmatory results explicitly. No new participant recruitment, specimen collection or identifiable clinical-record access was performed.",
   "creators": [
     {
       "name": "Zhong, Lizhe",
@@ -76,7 +76,7 @@
     "reproducibility"
   ],
   "license": "cc-by-4.0",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "related_identifiers": [
     {
       "identifier": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261363",

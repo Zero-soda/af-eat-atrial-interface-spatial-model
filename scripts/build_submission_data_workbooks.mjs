@@ -232,7 +232,16 @@ const crossAtlasSourceSheets = [
   { display: "Figure 5", panels: "random controls", sheet: "F5 matched controls", file: "results/frozen_gse261363_random_gene_controls.tsv", description: "Expression-matched random-gene empirical controls" },
   { display: "Figure 6", panels: "cohort effects", sheet: "F6 cohort effects", file: "data/processed/frozen_external_validation_effects.tsv", description: "Cohort-specific Hedges' g and adjusted effects" },
   { display: "Figure 6", panels: "meta-analysis", sheet: "F6 meta analysis", file: "data/processed/frozen_external_validation_meta_analysis.tsv", description: "Two-cohort random-effects synthesis" },
-  { display: "Figure 6", panels: "matched controls", sheet: "F6 matched controls", file: "data/processed/frozen_external_validation_random_controls.tsv", description: "Expression-matched random-module controls" }
+  { display: "Figure 6", panels: "matched controls", sheet: "F6 matched controls", file: "data/processed/frozen_external_validation_random_controls.tsv", description: "Expression-matched random-module controls" },
+  { display: "Supplementary Figure 5", panels: "a", sheet: "SF5 spatial permutations", file: "data/processed/spatial_moran_permutation.tsv", description: "Within-section Moran permutation nulls and multiplicity-adjusted empirical values" },
+  { display: "Supplementary Figure 5", panels: "a", sheet: "SF5 neighbour sensitivity", file: "data/processed/spatial_moran_neighbor_sensitivity.tsv", description: "Moran sensitivity across four, six and eight nearest neighbours" },
+  { display: "Supplementary Figure 5", panels: "b", sheet: "SF5 donor summaries", file: "data/processed/spatial_donor_level_summary.tsv", description: "Section metrics averaged within donor and anatomy" },
+  { display: "Supplementary Figure 5", panels: "b", sheet: "SF5 donor bootstrap", file: "data/processed/spatial_donor_cluster_bootstrap.tsv", description: "Donor-cluster bootstrap intervals retaining all sections per sampled donor" },
+  { display: "Supplementary Figure 5", panels: "c", sheet: "SF5 common gene", file: "data/processed/spatial_common_gene_sensitivity.tsv", description: "Cross-atlas rescoring restricted to GeoMx-detectable module genes" },
+  { display: "Supplementary Figure 6", panels: "a-b", sheet: "SF6 UCell sensitivity", file: "data/processed/spatial_ucell_sensitivity.tsv", description: "Alternative rank-based target-correlation and Moran sensitivity results" },
+  { display: "Supplementary Figure 6", panels: "c", sheet: "SF6 derivation donor LOO", file: "data/processed/derivation_donor_leave_one_out.tsv", description: "Module reselection and spatial validation after omission of each derivation donor" },
+  { display: "Supplementary Figure 6", panels: "d", sheet: "SF6 strict random summary", file: "results/gse261363_multifeature_random_controls.tsv", description: "Expression- and detection-matched, correlation-proximity-constrained random-module summary" },
+  { display: "Supplementary Figure 6", panels: "d", sheet: "SF6 strict random null", file: "results/gse261363_multifeature_random_distribution.tsv.gz", description: "Iteration-level multifeature random-module null distribution" }
 ];
 
 const crossAtlasSupplementarySheets = [
@@ -244,7 +253,16 @@ const crossAtlasSupplementarySheets = [
   { display: "Supplementary Table 6", panels: "all", sheet: "T6 external coverage", file: "data/processed/frozen_external_validation_gene_coverage.tsv", description: "Frozen-gene coverage in external cohorts" },
   { display: "Supplementary Table 7", panels: "all", sheet: "T7 external gene omit", file: "data/processed/frozen_external_validation_leave_one_gene_out.tsv", description: "External leave-one-gene-out effects" },
   { display: "Supplementary Table 8", panels: "all", sheet: "T8 CITE paired deltas", file: "results/gse263154_eat_raa_paired_deltas.tsv", description: "Donor-level paired CITE-seq tissue contrasts" },
-  { display: "Supplementary Table 9", panels: "all", sheet: "T9 sample scores", file: "data/processed/frozen_external_validation_sample_scores.tsv", description: "External validation sample-level scores" }
+  { display: "Supplementary Table 9", panels: "all", sheet: "T9 sample scores", file: "data/processed/frozen_external_validation_sample_scores.tsv", description: "External validation sample-level scores" },
+  { display: "Supplementary Table 10", panels: "all", sheet: "T10 spatial permutations", file: "data/processed/spatial_moran_permutation.tsv", description: "Formal within-section spatial permutation tests" },
+  { display: "Supplementary Table 11", panels: "all", sheet: "T11 donor bootstrap", file: "data/processed/spatial_donor_cluster_bootstrap.tsv", description: "Donor-cluster bootstrap summaries" },
+  { display: "Supplementary Table 12", panels: "all", sheet: "T12 common gene", file: "data/processed/spatial_common_gene_sensitivity.tsv", description: "Common-gene transfer sensitivity results" },
+  { display: "Supplementary Table 13", panels: "all", sheet: "T13 common inventory", file: "data/processed/spatial_common_gene_inventory.tsv", description: "Module genes retained for common-gene rescoring" },
+  { display: "Supplementary Table 14", panels: "all", sheet: "T14 provenance audit", file: "data/processed/dataset_provenance_overlap_audit.tsv", description: "Source-study provenance and possible donor-overlap audit" },
+  { display: "Supplementary Table 15", panels: "all", sheet: "T15 UCell sensitivity", file: "data/processed/spatial_ucell_sensitivity.tsv", description: "Alternative UCell-style spatial scoring sensitivity" },
+  { display: "Supplementary Table 16", panels: "all", sheet: "T16 derivation donor LOO", file: "data/processed/derivation_donor_leave_one_out.tsv", description: "Leave-one-derivation-donor-out module stability and transfer" },
+  { display: "Supplementary Table 17", panels: "all", sheet: "T17 strict random summary", file: "results/gse261363_multifeature_random_controls.tsv", description: "Multifeature random-module control summary and adjusted empirical values" },
+  { display: "Supplementary Table 18", panels: "all", sheet: "T18 strict random null", file: "results/gse261363_multifeature_random_distribution.tsv.gz", description: "Iteration-level multifeature random-module null values" }
 ];
 
 
@@ -314,6 +332,7 @@ function safePreviewName(name) {
 function styleDataSheet(sheet, rows) {
   const rowCount = rows.length;
   const colCount = rows[0].length;
+  let needsTallRows = false;
   const all = sheet.getRangeByIndexes(0, 0, rowCount, colCount);
   all.format.font = { name: "Arial", size: 9, color: "#1F2933" };
   all.format.verticalAlignment = "center";
@@ -341,7 +360,14 @@ function styleDataSheet(sheet, rows) {
       column.format.horizontalAlignment = "right";
     } else {
       column.format.horizontalAlignment = "left";
+      if (rowCount <= 100 && bodyLength > 48) {
+        column.format.wrapText = true;
+        needsTallRows = true;
+      }
     }
+  }
+  if (needsTallRows && rowCount > 1) {
+    sheet.getRangeByIndexes(1, 0, rowCount - 1, colCount).format.rowHeight = 54;
   }
 }
 

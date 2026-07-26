@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="141.12pt" height="169.92pt" viewBox="0 0 141.12 169.92" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-07-26T15:16:30.211310</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 169.92
+L 141.12 169.92
+L 141.12 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 10.30176 56.41344
+L 130.81824 56.41344
+Q 134.34624 56.41344 134.34624 52.16544
+L 134.34624 27.69696
+Q 134.34624 23.44896 130.81824 23.44896
+L 10.30176 23.44896
+Q 6.77376 23.44896 6.77376 27.69696
+L 6.77376 52.16544
+Q 6.77376 56.41344 10.30176 56.41344
+z
+" style="fill: #eaf0fa; stroke: #4f70b2; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 70.56 56.0736
+Q 70.56 59.472 70.56 62.031875
+" clip-path="url(#p48169a7cd9)" style="fill: none; stroke: #aeb9c4; stroke-width: 0.75; stroke-linecap: round"/>
+    <path d="M 71.96 59.231875
+L 70.56 62.031875
+L 69.16 59.231875
+z
+" clip-path="url(#p48169a7cd9)" style="fill: #aeb9c4; stroke: #aeb9c4; stroke-width: 0.75; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 10.30176 97.19424
+L 130.81824 97.19424
+Q 134.34624 97.19424 134.34624 92.94624
+L 134.34624 66.77856
+Q 134.34624 62.53056 130.81824 62.53056
+L 10.30176 62.53056
+Q 6.77376 62.53056 6.77376 66.77856
+L 6.77376 92.94624
+Q 6.77376 97.19424 10.30176 97.19424
+z
+" style="fill: #e8f4f1; stroke: #2f8b84; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 70.56 96.8544
+Q 70.56 100.2528 70.56 102.812675
+" clip-path="url(#p48169a7cd9)" style="fill: none; stroke: #aeb9c4; stroke-width: 0.75; stroke-linecap: round"/>
+    <path d="M 71.96 100.012675
+L 70.56 102.812675
+L 69.16 100.012675
+z
+" clip-path="url(#p48169a7cd9)" style="fill: #aeb9c4; stroke: #aeb9c4; stroke-width: 0.75; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 10.30176 137.97504
+L 64.49184 137.97504
+Q 68.01984 137.97504 68.01984 133.72704
+L 68.01984 107.55936
+Q 68.01984 103.31136 64.49184 103.31136
+L 10.30176 103.31136
+Q 6.77376 103.31136 6.77376 107.55936
+L 6.77376 133.72704
+Q 6.77376 137.97504 10.30176 137.97504
+z
+" style="fill: #f9f0ec; stroke: #bf5b4b; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 76.62816 137.97504
+L 130.81824 137.97504
+Q 134.34624 137.97504 134.34624 133.72704
+L 134.34624 107.55936
+Q 134.34624 103.31136 130.81824 103.31136
+L 76.62816 103.31136
+Q 73.10016 103.31136 73.10016 107.55936
+L 73.10016 133.72704
+Q 73.10016 137.97504 76.62816 137.97504
+z
+" style="fill: #f5f1e7; stroke: #a77718; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 9.31392 162.61344
+L 131.80608 162.61344
+Q 134.34624 162.61344 134.34624 159.55488
+L 134.34624 145.45152
+Q 134.34624 142.39296 131.80608 142.39296
+L 9.31392 142.39296
+Q 6.77376 142.39296 6.77376 145.45152
+L 6.77376 159.55488
+Q 6.77376 162.61344 9.31392 162.61344
+z
+" style="fill: #273744; stroke: #273744; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202a35" x="8.4672" y="11.528978" transform="rotate(-0 8.4672 11.528978)">Cross-atlas atrial substrate transfer</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 4.7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #667789" x="8.4672" y="18.714529" transform="rotate(-0 8.4672 18.714529)">Frozen before the AF spatial cohort is examined</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 5.35px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #4f70b2" x="14.112" y="35.330146" transform="rotate(-0 14.112 35.330146)">1  Freeze three substrate modules</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 4.45px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202a35" x="14.112" y="43.170922" transform="rotate(-0 14.112 43.170922)">GSE238242 | 11,986 nuclei | 7 donors</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 4.7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202a35" x="24.696" y="51.682549" transform="rotate(-0 24.696 51.682549)">Fibrotic</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 4.7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202a35" x="65.6208" y="51.682549" transform="rotate(-0 65.6208 51.682549)">Immune</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 4.7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202a35" x="103.7232" y="51.682549" transform="rotate(-0 103.7232 51.682549)">Electrical</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2f8b84" x="14.112" y="74.156937" transform="rotate(-0 14.112 74.156937)">2  Validate atrial anatomy without refitting</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 4.45px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202a35" x="14.112" y="83.441962" transform="rotate(-0 14.112 83.441962)">2 atlases | 16 sections | 18,058 spots</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 4px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #667789" x="14.112" y="90.575163" transform="rotate(-0 14.112 90.575163)">Concordance + spatial autocorrelation: positive</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 5.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #bf5b4b" x="13.4064" y="115.083342" transform="rotate(-0 13.4064 115.083342)">3  Apply to AF border</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 4.25px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202a35" x="13.4064" y="123.387444" transform="rotate(-0 13.4064 123.387444)">4 patients | 48 ROIs</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 3.95px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #667789" x="13.4064" y="130.856726" transform="rotate(-0 13.4064 130.856726)">Directional, not predictive</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 4.55px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #9a6a0e" x="79.7328" y="114.610124" transform="rotate(-0 79.7328 114.610124)">4  Test disease transfer</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 4.25px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #202a35" x="79.7328" y="123.386116" transform="rotate(-0 79.7328 123.386116)">3 cohorts | 254 samples</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 3.95px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #667789" x="79.7328" y="129.157448" transform="rotate(-0 79.7328 129.157448)">AF effects heterogeneous</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 4.65px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(42.135059 151.112176)">Conserved atrial anatomy</text>
+    <text style="font-weight: 700; font-size: 4.65px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(41.33366 156.57025)">≠ universal AF association</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m5d197a4403" d="M 0 1.802776
+C 0.478102 1.802776 0.936686 1.612824 1.274755 1.274755
+C 1.612824 0.936686 1.802776 0.478102 1.802776 0
+C 1.802776 -0.478102 1.612824 -0.936686 1.274755 -1.274755
+C 0.936686 -1.612824 0.478102 -1.802776 0 -1.802776
+C -0.478102 -1.802776 -0.936686 -1.612824 -1.274755 -1.274755
+C -1.612824 -0.936686 -1.802776 -0.478102 -1.802776 0
+C -1.802776 0.478102 -1.612824 0.936686 -1.274755 1.274755
+C -0.936686 1.612824 -0.478102 1.802776 0 1.802776
+z
+" style="stroke: #ffffff; stroke-width: 0.3"/>
+    </defs>
+    <g clip-path="url(#p48169a7cd9)">
+     <use xlink:href="#m5d197a4403" x="19.7568" y="50.46624" style="fill: #bf5b4b; stroke: #ffffff; stroke-width: 0.3"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m8c0141f19d" d="M 0 1.802776
+C 0.478102 1.802776 0.936686 1.612824 1.274755 1.274755
+C 1.612824 0.936686 1.802776 0.478102 1.802776 0
+C 1.802776 -0.478102 1.612824 -0.936686 1.274755 -1.274755
+C 0.936686 -1.612824 0.478102 -1.802776 0 -1.802776
+C -0.478102 -1.802776 -0.936686 -1.612824 -1.274755 -1.274755
+C -1.612824 -0.936686 -1.802776 -0.478102 -1.802776 0
+C -1.802776 0.478102 -1.612824 0.936686 -1.274755 1.274755
+C -0.936686 1.612824 -0.478102 1.802776 0 1.802776
+z
+" style="stroke: #ffffff; stroke-width: 0.3"/>
+    </defs>
+    <g clip-path="url(#p48169a7cd9)">
+     <use xlink:href="#m8c0141f19d" x="60.6816" y="50.46624" style="fill: #2f8b84; stroke: #ffffff; stroke-width: 0.3"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <defs>
+     <path id="m127c137e61" d="M 0 1.802776
+C 0.478102 1.802776 0.936686 1.612824 1.274755 1.274755
+C 1.612824 0.936686 1.802776 0.478102 1.802776 0
+C 1.802776 -0.478102 1.612824 -0.936686 1.274755 -1.274755
+C 0.936686 -1.612824 0.478102 -1.802776 0 -1.802776
+C -0.478102 -1.802776 -0.936686 -1.612824 -1.274755 -1.274755
+C -1.612824 -0.936686 -1.802776 -0.478102 -1.802776 0
+C -1.802776 0.478102 -1.612824 0.936686 -1.274755 1.274755
+C -0.936686 1.612824 -0.478102 1.802776 0 1.802776
+z
+" style="stroke: #ffffff; stroke-width: 0.3"/>
+    </defs>
+    <g clip-path="url(#p48169a7cd9)">
+     <use xlink:href="#m127c137e61" x="98.784" y="50.46624" style="fill: #4f70b2; stroke: #ffffff; stroke-width: 0.3"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p48169a7cd9">
+   <rect x="0" y="0" width="141.12" height="169.92"/>
+  </clipPath>
+ </defs>
+</svg>
